@@ -175,7 +175,7 @@ def summarise(df, n_scale=None):
 
 
 def compare_with_paper(summary, appendixB):
-    """Long table: our value, paper value and ratio for every setup, method and measure."""
+    """Long table: reproduced value, paper value and ratio for every setup, method and measure."""
     long = summary.melt(id_vars=['R', 'TSL', 'L', 'method'], var_name='measure', value_name='ours')
     j = appendixB.merge(long, on=['R', 'TSL', 'L', 'method', 'measure'], how='inner')
     j['ratio'] = j['ours'] / j['value']

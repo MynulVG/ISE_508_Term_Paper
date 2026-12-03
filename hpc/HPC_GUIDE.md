@@ -1,41 +1,40 @@
 # Running the replication on the KFUPM HPC
 
-Written for your setup from the JupyterLab cheat sheet: project space `/project/g202528630`, Python environment `/project/g202528630/envs/lab`, login with `ssh hpc`. If your paths differ, change `ENV` at the top of `hpc/run_notebook.slurm`.
+Written for the KFUPM HPC (Slurm), but it works on any Slurm cluster. The commands assume a project space `/project/<your-id>`, a Python environment `/project/<your-id>/envs/lab` and an SSH alias `hpc` for the login node. Change `ENV` at the top of `hpc/run_notebook.slurm` to your own environment.
 
 Two facts drive the workflow:
 
 * **Compute nodes have no internet.** Packages are installed once from the login node, and the M5 data is uploaded, not downloaded.
-* **JupyterLab sessions last 8 hours at most.** The long parts (ARIMA, LightGBM) therefore run as **batch jobs**, which can use a full 64-core node and keep running after you close your laptop. Notebooks 03 and 04 save their work in chunks, so a job that stops early continues where it left off when you submit it again.
+* **JupyterLab sessions last 8 hours at most.** The long parts (ARIMA, LightGBM) therefore run as **batch jobs**, which can use a full 64-core node and keep running after the session is closed. Notebooks 03 and 04 save their work in chunks, so a job that stops early continues where it left off when you submit it again.
 
-## Step 1: upload the project (laptop, PowerShell)
+## Step 1: get the project and the data (login node)
 
-```powershell
-scp .\M5-inventory-replication.zip hpc:/project/g202528630/
-scp .\m5.zip hpc:/project/g202528630/
+```bash
 ssh hpc
-cd /project/g202528630
-unzip M5-inventory-replication.zip
-mv m5.zip M5-inventory-replication/data/
+cd /project/<your-id>
+git clone https://github.com/MynulVG/ISE_508_Term_Paper.git M5-inventory-replication
 ```
+
+Then copy the three M5 files, or a zip file of them named `m5.zip`, into `M5-inventory-replication/data/` (for example with `scp` from a local computer). Compute nodes have no internet, so the data must be in place before the notebooks run.
 
 ## Step 2: install the packages (login node, once)
 
 ```bash
-/project/g202528630/envs/lab/bin/pip install numba statsforecast lightgbm pyarrow joblib scipy matplotlib nbconvert nbformat
+/project/<your-id>/envs/lab/bin/pip install numba statsforecast lightgbm pyarrow joblib scipy matplotlib nbconvert nbformat
 ```
 
-If pip fails on one of them: `module load conda/25.08` then `conda install -p /project/g202528630/envs/lab -c conda-forge <package>`.
+If pip fails on one of them: `module load conda/25.08` then `conda install -p /project/<your-id>/envs/lab -c conda-forge <package>`.
 
 ## Step 3: notebooks 00, 01, 02 in JupyterLab (about 15 minutes)
 
-Start JupyterLab as usual (`.\hpc-lab.cmd`; the default 4 CPUs are enough), open `M5-inventory-replication/notebooks/`, and run `00_data`, `01_methods` and `02_simulator` in order (Run > Run All Cells). Notebook 00 unpacks `data/m5.zip`. Notebook 02 contains the 600-series pilot (about 10 minutes on 4 cores; the cached result in `outputs/` is reused if you keep it).
+Start a JupyterLab session on a compute node (4 CPUs are enough), open `M5-inventory-replication/notebooks/`, and run `00_data`, `01_methods` and `02_simulator` in order (Run > Run All Cells). Notebook 00 unpacks `data/m5.zip`. Notebook 02 contains the 600-series pilot (about 10 minutes on 4 cores; the cached result in `outputs/` is reused if you keep it).
 
 ## Step 4: quick end-to-end test (batch, about 20 minutes)
 
 Checks that notebooks 03, 04 and 05 run on the cluster before you spend hours of compute. On the login node:
 
 ```bash
-cd /project/g202528630/M5-inventory-replication
+cd /project/<your-id>/M5-inventory-replication
 bash hpc/submit_all.sh test
 squeue --me
 ```
@@ -80,15 +79,15 @@ sbatch --dependency=afterok:$A --cpus-per-task=32 --mem=96G --time=04:00:00 \
      --export=ALL,NB=04_lgbm,M5_LGBM_EVERY=1,M5_LGBM_STAGE=simulate hpc/run_notebook.slurm
 ```
 
-Then rerun 05 with `--export=ALL,NB=05_results,M5_LGBM_EVERY=1`. Comparing `EVERY=28` with `EVERY=1` shows how much the retraining frequency matters, which is useful for the report.
+Then rerun 05 with `--export=ALL,NB=05_results,M5_LGBM_EVERY=1`. Comparing `EVERY=28` with `EVERY=1` shows how much the retraining frequency matters.
 
-## Step 6: send back
+## Step 6: collect the results
 
 1. `outputs/share_<date>.zip`: all tables, figures, logs and run information (a few MB)
 2. `notebooks/executed/03_full_run_job*.ipynb`, `04_lgbm_job*.ipynb`, `05_results_job*.ipynb`
-3. Optional, for the extension work later: `outputs/full/baselines.parquet` and `outputs/full/lgbm_every28_onehot.parquet` (the per-series results, a few hundred MB)
+3. The per-series results stay in `outputs/full/` (a few hundred MB). The extension notebooks read them from there.
 
-Download with the JupyterLab file panel (right-click > Download), or from your laptop: `scp hpc:/project/g202528630/M5-inventory-replication/outputs/share_*.zip .`
+Download with the JupyterLab file panel (right-click > Download), or from a local computer: `scp hpc:/project/<your-id>/M5-inventory-replication/outputs/share_*.zip .`
 
 ## Settings reference
 
@@ -109,7 +108,7 @@ Download with the JupyterLab file panel (right-click > Download), or from your l
 **8a. One-time setup on the login node** (internet needed): installs PyTorch for CUDA 12.8 plus `chronos-forecasting`, `tirex-ts` and `timesfm` into your environment, and downloads the three models' weights (about 1.5 GB) to `/project/$USER/hf_cache`:
 
 ```bash
-cd /project/g202528630/ISE508/M5-inventory-replication
+cd /project/<your-id>/ISE508/M5-inventory-replication
 bash hpc/setup_foundation_models.sh
 ```
 
@@ -129,10 +128,10 @@ sbatch --job-name=m5_08 --partition=gpu_x450 --gres=gpu:1 --cpus-per-task=16 --m
 
 Progress: `tail -f hpc/logs/m5_08_<jobid>.err` (the notebook prints one line every 25 origins, with the time left). To run only some models, add e.g. `M5_FM_MODELS=chronos2,tirex` to `--export`.
 
-**8d. CPU route (when the GPU queue is full).** One job per model on a whole CPU node, all four in parallel, then one job that runs the simulations once all four have finished. Each forecast job uses every allocated core. Expect about 2–5 hours per model on 64 cores (TimesFM is the slowest). Forecast jobs are resumable: if one hits its time limit, resubmit just that line.
+**8d. CPU route (when the GPU queue is full).** One job per model on a whole CPU node, all four in parallel, then one job that runs the simulations once all four have finished. Each forecast job uses every allocated core. In this project the models took 11 to 40 hours each on 32 cores (Chronos-2 with covariates was the slowest). Forecast jobs are resumable: if one hits its time limit, resubmit just that line.
 
 ```bash
-cd /project/g202528630/ISE508/M5-inventory-replication
+cd /project/<your-id>/ISE508/M5-inventory-replication
 J=""
 for M in chronos2 chronos2_cov timesfm25 tirex; do
   id=$(sbatch --parsable --job-name=m5_08_$M --partition=all,cpu_x440 --cpus-per-task=64 --mem=128G --time=24:00:00 \
@@ -150,11 +149,11 @@ The simulate job only uses models whose 325 origins are all done, so if one mode
 Needs the outputs of notebooks 03, 04 and 07 in `outputs/full` (already there). It reuses the saved forecasts, so no new forecasting is done. About 2 CPU-seconds per series: roughly 20–30 minutes on 16 cores. Resumable: if it stops, submit the same command again.
 
 ```bash
-cd /project/g202528630/ISE508/M5-inventory-replication
+cd /project/<your-id>/ISE508/M5-inventory-replication
 sbatch --job-name=m5_09 --partition=all,cpu_x440 --cpus-per-task=16 --mem=48G --time=03:00:00 \
        --export=ALL,NB=09_optimized_policy hpc/run_notebook.slurm
 ```
 
 Progress: `tail -f hpc/logs/m5_09_<jobid>.err` (one line per chunk of 256 series, 31 chunks, with the time left).
 
-Send back: `outputs/ext09_share_<date>.zip` (a few MB) and `notebooks/executed/09_optimized_policy_job*.ipynb`.
+Results: `outputs/ext09_share_<date>.zip` (a few MB) and `notebooks/executed/09_optimized_policy_job*.ipynb`.

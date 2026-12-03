@@ -1,0 +1,7 @@
+# Extra packages for notebook 08 (time-series foundation models), on top of requirements.txt.
+# Install PyTorch first for your platform (CPU or CUDA build), see https://pytorch.org
+torch
+chronos-forecasting>=2.3
+timesfm>=3.0
+tirex-ts>=1.4
+huggingface_hub

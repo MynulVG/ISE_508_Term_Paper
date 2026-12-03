@@ -14,7 +14,7 @@
 #SBATCH --error=hpc/logs/%x_%j.err
 
 set -euo pipefail
-ENV=${ENV:-/project/$USER/envs/lab}            # your JupyterLab environment (see the cheat sheet)
+ENV=${ENV:-/project/$USER/envs/lab}            # your Python environment
 NB=${NB:?set NB, e.g. --export=ALL,NB=03_full_run}
 cd "$SLURM_SUBMIT_DIR"                         # submit from the project folder
 mkdir -p hpc/logs notebooks/executed
