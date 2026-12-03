@@ -1,0 +1,22 @@
+{
+ "notebook": "03",
+ "host": "node0010",
+ "python": "3.12.15",
+ "cores": 64,
+ "test_mode": false,
+ "stages": [
+  "fast",
+  "es",
+  "arima"
+ ],
+ "arima_series": 7906,
+ "series": 7906,
+ "finished": "2026-11-06 11:40:11",
+ "versions": {
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "numba": "0.68.0",
+  "statsforecast": "2.1.1",
+  "scipy": "1.18.1"
+ }
+}

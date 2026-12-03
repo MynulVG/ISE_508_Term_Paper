@@ -1,0 +1,7 @@
+measure,a: daily q × (R+L) + ss,b: daily q × (R+L),c: q of (R+L) totals,d: daily q type 7 × (R+L),e: q of (R+L) totals + ss
+Ctot,0.989,0.76,1.006,0.757,1.002
+Fill Rate,1.0,1.024,1.004,1.024,1.003
+SL,1.001,1.02,1.003,1.02,1.002
+SPL,0.978,1.365,1.177,1.363,0.925
+Scaled Holding Inventory,1.056,2.371,1.294,2.365,0.983
+Scaled Lost Sales,0.931,0.17,0.837,0.171,0.902

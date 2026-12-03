@@ -1,0 +1,1873 @@
+R,TSL,L,measure,method,value
+3,0.9,3,SPL,Naive,1.36
+3,0.9,3,SPL,sNaive,0.97
+3,0.9,3,SPL,Quant,1.04
+3,0.9,3,SPL,MA,0.9
+3,0.9,3,SPL,SES,0.87
+3,0.9,3,SPL,CRO,0.99
+3,0.9,3,SPL,TSB,0.9
+3,0.9,3,SPL,SBA,0.98
+3,0.9,3,SPL,ES,0.88
+3,0.9,3,SPL,ARIMA,0.88
+3,0.9,3,SPL,ADIDA,0.87
+3,0.9,3,SPL,iMAPA,0.87
+3,0.9,3,SPL,LGBM,0.99
+3,0.9,3,Scaled Holding Inventory,Naive,14.08
+3,0.9,3,Scaled Holding Inventory,sNaive,7.58
+3,0.9,3,Scaled Holding Inventory,Quant,6.4
+3,0.9,3,Scaled Holding Inventory,MA,6.71
+3,0.9,3,Scaled Holding Inventory,SES,6.55
+3,0.9,3,Scaled Holding Inventory,CRO,6.39
+3,0.9,3,Scaled Holding Inventory,TSB,6.89
+3,0.9,3,Scaled Holding Inventory,SBA,6.34
+3,0.9,3,Scaled Holding Inventory,ES,6.56
+3,0.9,3,Scaled Holding Inventory,ARIMA,6.52
+3,0.9,3,Scaled Holding Inventory,ADIDA,6.29
+3,0.9,3,Scaled Holding Inventory,iMAPA,6.36
+3,0.9,3,Scaled Holding Inventory,LGBM,6.44
+3,0.9,3,Scaled Lost Sales,Naive,7.04
+3,0.9,3,Scaled Lost Sales,sNaive,15.99
+3,0.9,3,Scaled Lost Sales,Quant,23.25
+3,0.9,3,Scaled Lost Sales,MA,18.31
+3,0.9,3,Scaled Lost Sales,SES,18.5
+3,0.9,3,Scaled Lost Sales,CRO,21.05
+3,0.9,3,Scaled Lost Sales,TSB,16.83
+3,0.9,3,Scaled Lost Sales,SBA,21.29
+3,0.9,3,Scaled Lost Sales,ES,18.45
+3,0.9,3,Scaled Lost Sales,ARIMA,18.4
+3,0.9,3,Scaled Lost Sales,ADIDA,19.54
+3,0.9,3,Scaled Lost Sales,iMAPA,19.24
+3,0.9,3,Scaled Lost Sales,LGBM,21.38
+3,0.9,3,SL,Naive,0.99
+3,0.9,3,SL,sNaive,0.97
+3,0.9,3,SL,Quant,0.95
+3,0.9,3,SL,MA,0.96
+3,0.9,3,SL,SES,0.96
+3,0.9,3,SL,CRO,0.96
+3,0.9,3,SL,TSB,0.97
+3,0.9,3,SL,SBA,0.96
+3,0.9,3,SL,ES,0.96
+3,0.9,3,SL,ARIMA,0.96
+3,0.9,3,SL,ADIDA,0.96
+3,0.9,3,SL,iMAPA,0.96
+3,0.9,3,SL,LGBM,0.96
+3,0.9,3,Fill Rate,Naive,0.98
+3,0.9,3,Fill Rate,sNaive,0.96
+3,0.9,3,Fill Rate,Quant,0.94
+3,0.9,3,Fill Rate,MA,0.95
+3,0.9,3,Fill Rate,SES,0.95
+3,0.9,3,Fill Rate,CRO,0.94
+3,0.9,3,Fill Rate,TSB,0.96
+3,0.9,3,Fill Rate,SBA,0.94
+3,0.9,3,Fill Rate,ES,0.95
+3,0.9,3,Fill Rate,ARIMA,0.95
+3,0.9,3,Fill Rate,ADIDA,0.95
+3,0.9,3,Fill Rate,iMAPA,0.95
+3,0.9,3,Fill Rate,LGBM,0.94
+3,0.9,3,Ctot,Naive,301000.0
+3,0.9,3,Ctot,sNaive,486000.0
+3,0.9,3,Ctot,Quant,627000.0
+3,0.9,3,Ctot,MA,521000.0
+3,0.9,3,Ctot,SES,522000.0
+3,0.9,3,Ctot,CRO,565000.0
+3,0.9,3,Ctot,TSB,501000.0
+3,0.9,3,Ctot,SBA,569000.0
+3,0.9,3,Ctot,ES,536000.0
+3,0.9,3,Ctot,ARIMA,535000.0
+3,0.9,3,Ctot,ADIDA,539000.0
+3,0.9,3,Ctot,iMAPA,532000.0
+3,0.9,3,Ctot,LGBM,591000.0
+3,0.9,9,SPL,Naive,2.54
+3,0.9,9,SPL,sNaive,1.7
+3,0.9,9,SPL,Quant,1.9
+3,0.9,9,SPL,MA,1.57
+3,0.9,9,SPL,SES,1.49
+3,0.9,9,SPL,CRO,1.68
+3,0.9,9,SPL,TSB,1.56
+3,0.9,9,SPL,SBA,1.67
+3,0.9,9,SPL,ES,1.51
+3,0.9,9,SPL,ARIMA,1.49
+3,0.9,9,SPL,ADIDA,1.48
+3,0.9,9,SPL,iMAPA,1.47
+3,0.9,9,SPL,LGBM,1.64
+3,0.9,9,Scaled Holding Inventory,Naive,30.54
+3,0.9,9,Scaled Holding Inventory,sNaive,13.07
+3,0.9,9,Scaled Holding Inventory,Quant,9.23
+3,0.9,9,Scaled Holding Inventory,MA,10.95
+3,0.9,9,Scaled Holding Inventory,SES,10.41
+3,0.9,9,Scaled Holding Inventory,CRO,9.67
+3,0.9,9,Scaled Holding Inventory,TSB,11.34
+3,0.9,9,Scaled Holding Inventory,SBA,9.54
+3,0.9,9,Scaled Holding Inventory,ES,10.66
+3,0.9,9,Scaled Holding Inventory,ARIMA,10.48
+3,0.9,9,Scaled Holding Inventory,ADIDA,9.63
+3,0.9,9,Scaled Holding Inventory,iMAPA,9.85
+3,0.9,9,Scaled Holding Inventory,LGBM,9.42
+3,0.9,9,Scaled Lost Sales,Naive,3.03
+3,0.9,9,Scaled Lost Sales,sNaive,12.59
+3,0.9,9,Scaled Lost Sales,Quant,25.18
+3,0.9,9,Scaled Lost Sales,MA,16.42
+3,0.9,9,Scaled Lost Sales,SES,17.12
+3,0.9,9,Scaled Lost Sales,CRO,20.43
+3,0.9,9,Scaled Lost Sales,TSB,14.38
+3,0.9,9,Scaled Lost Sales,SBA,20.74
+3,0.9,9,Scaled Lost Sales,ES,16.65
+3,0.9,9,Scaled Lost Sales,ARIMA,16.66
+3,0.9,9,Scaled Lost Sales,ADIDA,18.74
+3,0.9,9,Scaled Lost Sales,iMAPA,18.35
+3,0.9,9,Scaled Lost Sales,LGBM,19.44
+3,0.9,9,SL,Naive,0.99
+3,0.9,9,SL,sNaive,0.98
+3,0.9,9,SL,Quant,0.95
+3,0.9,9,SL,MA,0.97
+3,0.9,9,SL,SES,0.97
+3,0.9,9,SL,CRO,0.96
+3,0.9,9,SL,TSB,0.97
+3,0.9,9,SL,SBA,0.96
+3,0.9,9,SL,ES,0.97
+3,0.9,9,SL,ARIMA,0.97
+3,0.9,9,SL,ADIDA,0.96
+3,0.9,9,SL,iMAPA,0.96
+3,0.9,9,SL,LGBM,0.96
+3,0.9,9,Fill Rate,Naive,0.99
+3,0.9,9,Fill Rate,sNaive,0.97
+3,0.9,9,Fill Rate,Quant,0.93
+3,0.9,9,Fill Rate,MA,0.96
+3,0.9,9,Fill Rate,SES,0.96
+3,0.9,9,Fill Rate,CRO,0.95
+3,0.9,9,Fill Rate,TSB,0.96
+3,0.9,9,Fill Rate,SBA,0.95
+3,0.9,9,Fill Rate,ES,0.96
+3,0.9,9,Fill Rate,ARIMA,0.96
+3,0.9,9,Fill Rate,ADIDA,0.95
+3,0.9,9,Fill Rate,iMAPA,0.95
+3,0.9,9,Fill Rate,LGBM,0.95
+3,0.9,9,Ctot,Naive,197000.0
+3,0.9,9,Ctot,sNaive,418000.0
+3,0.9,9,Ctot,Quant,657000.0
+3,0.9,9,Ctot,MA,474000.0
+3,0.9,9,Ctot,SES,474000.0
+3,0.9,9,Ctot,CRO,535000.0
+3,0.9,9,Ctot,TSB,444000.0
+3,0.9,9,Ctot,SBA,541000.0
+3,0.9,9,Ctot,ES,499000.0
+3,0.9,9,Ctot,ARIMA,503000.0
+3,0.9,9,Ctot,ADIDA,503000.0
+3,0.9,9,Ctot,iMAPA,491000.0
+3,0.9,9,Ctot,LGBM,574000.0
+3,0.95,3,SPL,Naive,0.81
+3,0.95,3,SPL,sNaive,0.61
+3,0.95,3,SPL,Quant,0.66
+3,0.95,3,SPL,MA,0.57
+3,0.95,3,SPL,SES,0.55
+3,0.95,3,SPL,CRO,0.62
+3,0.95,3,SPL,TSB,0.56
+3,0.95,3,SPL,SBA,0.62
+3,0.95,3,SPL,ES,0.55
+3,0.95,3,SPL,ARIMA,0.55
+3,0.95,3,SPL,ADIDA,0.55
+3,0.95,3,SPL,iMAPA,0.55
+3,0.95,3,SPL,LGBM,0.63
+3,0.95,3,Scaled Holding Inventory,Naive,15.65
+3,0.95,3,Scaled Holding Inventory,sNaive,8.99
+3,0.95,3,Scaled Holding Inventory,Quant,7.86
+3,0.95,3,Scaled Holding Inventory,MA,8.05
+3,0.95,3,Scaled Holding Inventory,SES,7.85
+3,0.95,3,Scaled Holding Inventory,CRO,7.79
+3,0.95,3,Scaled Holding Inventory,TSB,8.24
+3,0.95,3,Scaled Holding Inventory,SBA,7.73
+3,0.95,3,Scaled Holding Inventory,ES,7.87
+3,0.95,3,Scaled Holding Inventory,ARIMA,7.85
+3,0.95,3,Scaled Holding Inventory,ADIDA,7.6
+3,0.95,3,Scaled Holding Inventory,iMAPA,7.65
+3,0.95,3,Scaled Holding Inventory,LGBM,7.91
+3,0.95,3,Scaled Lost Sales,Naive,3.61
+3,0.95,3,Scaled Lost Sales,sNaive,8.51
+3,0.95,3,Scaled Lost Sales,Quant,13.29
+3,0.95,3,Scaled Lost Sales,MA,9.95
+3,0.95,3,Scaled Lost Sales,SES,10.11
+3,0.95,3,Scaled Lost Sales,CRO,11.56
+3,0.95,3,Scaled Lost Sales,TSB,8.99
+3,0.95,3,Scaled Lost Sales,SBA,11.7
+3,0.95,3,Scaled Lost Sales,ES,10.1
+3,0.95,3,Scaled Lost Sales,ARIMA,10.04
+3,0.95,3,Scaled Lost Sales,ADIDA,10.73
+3,0.95,3,Scaled Lost Sales,iMAPA,10.54
+3,0.95,3,Scaled Lost Sales,LGBM,11.78
+3,0.95,3,SL,Naive,0.99
+3,0.95,3,SL,sNaive,0.98
+3,0.95,3,SL,Quant,0.97
+3,0.95,3,SL,MA,0.98
+3,0.95,3,SL,SES,0.98
+3,0.95,3,SL,CRO,0.98
+3,0.95,3,SL,TSB,0.98
+3,0.95,3,SL,SBA,0.98
+3,0.95,3,SL,ES,0.98
+3,0.95,3,SL,ARIMA,0.98
+3,0.95,3,SL,ADIDA,0.98
+3,0.95,3,SL,iMAPA,0.98
+3,0.95,3,SL,LGBM,0.98
+3,0.95,3,Fill Rate,Naive,0.99
+3,0.95,3,Fill Rate,sNaive,0.98
+3,0.95,3,Fill Rate,Quant,0.96
+3,0.95,3,Fill Rate,MA,0.97
+3,0.95,3,Fill Rate,SES,0.97
+3,0.95,3,Fill Rate,CRO,0.97
+3,0.95,3,Fill Rate,TSB,0.98
+3,0.95,3,Fill Rate,SBA,0.97
+3,0.95,3,Fill Rate,ES,0.97
+3,0.95,3,Fill Rate,ARIMA,0.97
+3,0.95,3,Fill Rate,ADIDA,0.97
+3,0.95,3,Fill Rate,iMAPA,0.97
+3,0.95,3,Fill Rate,LGBM,0.97
+3,0.95,3,Ctot,Naive,258000.0
+3,0.95,3,Ctot,sNaive,413000.0
+3,0.95,3,Ctot,Quant,536000.0
+3,0.95,3,Ctot,MA,447000.0
+3,0.95,3,Ctot,SES,447000.0
+3,0.95,3,Ctot,CRO,482000.0
+3,0.95,3,Ctot,TSB,429000.0
+3,0.95,3,Ctot,SBA,485000.0
+3,0.95,3,Ctot,ES,463000.0
+3,0.95,3,Ctot,ARIMA,464000.0
+3,0.95,3,Ctot,ADIDA,463000.0
+3,0.95,3,Ctot,iMAPA,456000.0
+3,0.95,3,Ctot,LGBM,507000.0
+3,0.95,9,SPL,Naive,1.49
+3,0.95,9,SPL,sNaive,1.06
+3,0.95,9,SPL,Quant,1.21
+3,0.95,9,SPL,MA,0.98
+3,0.95,9,SPL,SES,0.94
+3,0.95,9,SPL,CRO,1.06
+3,0.95,9,SPL,TSB,0.99
+3,0.95,9,SPL,SBA,1.05
+3,0.95,9,SPL,ES,0.96
+3,0.95,9,SPL,ARIMA,0.95
+3,0.95,9,SPL,ADIDA,0.94
+3,0.95,9,SPL,iMAPA,0.93
+3,0.95,9,SPL,LGBM,1.04
+3,0.95,9,Scaled Holding Inventory,Naive,33.16
+3,0.95,9,Scaled Holding Inventory,sNaive,15.32
+3,0.95,9,Scaled Holding Inventory,Quant,11.45
+3,0.95,9,Scaled Holding Inventory,MA,13.07
+3,0.95,9,Scaled Holding Inventory,SES,12.45
+3,0.95,9,Scaled Holding Inventory,CRO,11.9
+3,0.95,9,Scaled Holding Inventory,TSB,13.56
+3,0.95,9,Scaled Holding Inventory,SBA,11.73
+3,0.95,9,Scaled Holding Inventory,ES,12.74
+3,0.95,9,Scaled Holding Inventory,ARIMA,12.56
+3,0.95,9,Scaled Holding Inventory,ADIDA,11.68
+3,0.95,9,Scaled Holding Inventory,iMAPA,11.87
+3,0.95,9,Scaled Holding Inventory,LGBM,11.73
+3,0.95,9,Scaled Lost Sales,Naive,1.66
+3,0.95,9,Scaled Lost Sales,sNaive,6.54
+3,0.95,9,Scaled Lost Sales,Quant,15.22
+3,0.95,9,Scaled Lost Sales,MA,8.92
+3,0.95,9,Scaled Lost Sales,SES,9.35
+3,0.95,9,Scaled Lost Sales,CRO,11.37
+3,0.95,9,Scaled Lost Sales,TSB,7.57
+3,0.95,9,Scaled Lost Sales,SBA,11.6
+3,0.95,9,Scaled Lost Sales,ES,9.24
+3,0.95,9,Scaled Lost Sales,ARIMA,9.28
+3,0.95,9,Scaled Lost Sales,ADIDA,10.42
+3,0.95,9,Scaled Lost Sales,iMAPA,10.16
+3,0.95,9,Scaled Lost Sales,LGBM,10.97
+3,0.95,9,SL,Naive,1.0
+3,0.95,9,SL,sNaive,0.99
+3,0.95,9,SL,Quant,0.97
+3,0.95,9,SL,MA,0.98
+3,0.95,9,SL,SES,0.98
+3,0.95,9,SL,CRO,0.98
+3,0.95,9,SL,TSB,0.99
+3,0.95,9,SL,SBA,0.98
+3,0.95,9,SL,ES,0.98
+3,0.95,9,SL,ARIMA,0.98
+3,0.95,9,SL,ADIDA,0.98
+3,0.95,9,SL,iMAPA,0.98
+3,0.95,9,SL,LGBM,0.98
+3,0.95,9,Fill Rate,Naive,1.0
+3,0.95,9,Fill Rate,sNaive,0.98
+3,0.95,9,Fill Rate,Quant,0.96
+3,0.95,9,Fill Rate,MA,0.98
+3,0.95,9,Fill Rate,SES,0.98
+3,0.95,9,Fill Rate,CRO,0.97
+3,0.95,9,Fill Rate,TSB,0.98
+3,0.95,9,Fill Rate,SBA,0.97
+3,0.95,9,Fill Rate,ES,0.98
+3,0.95,9,Fill Rate,ARIMA,0.98
+3,0.95,9,Fill Rate,ADIDA,0.97
+3,0.95,9,Fill Rate,iMAPA,0.97
+3,0.95,9,Fill Rate,LGBM,0.97
+3,0.95,9,Ctot,Naive,177000.0
+3,0.95,9,Ctot,sNaive,349000.0
+3,0.95,9,Ctot,Quant,561000.0
+3,0.95,9,Ctot,MA,400000.0
+3,0.95,9,Ctot,SES,399000.0
+3,0.95,9,Ctot,CRO,452000.0
+3,0.95,9,Ctot,TSB,373000.0
+3,0.95,9,Ctot,SBA,457000.0
+3,0.95,9,Ctot,ES,431000.0
+3,0.95,9,Ctot,ARIMA,437000.0
+3,0.95,9,Ctot,ADIDA,427000.0
+3,0.95,9,Ctot,iMAPA,415000.0
+3,0.95,9,Ctot,LGBM,498000.0
+3,0.99,3,SPL,Naive,0.23
+3,0.99,3,SPL,sNaive,0.19
+3,0.99,3,SPL,Quant,0.31
+3,0.99,3,SPL,MA,0.18
+3,0.99,3,SPL,SES,0.17
+3,0.99,3,SPL,CRO,0.19
+3,0.99,3,SPL,TSB,0.18
+3,0.99,3,SPL,SBA,0.19
+3,0.99,3,SPL,ES,0.17
+3,0.99,3,SPL,ARIMA,0.17
+3,0.99,3,SPL,ADIDA,0.17
+3,0.99,3,SPL,iMAPA,0.17
+3,0.99,3,SPL,LGBM,0.19
+3,0.99,3,Scaled Holding Inventory,Naive,18.68
+3,0.99,3,Scaled Holding Inventory,sNaive,12.02
+3,0.99,3,Scaled Holding Inventory,Quant,8.44
+3,0.99,3,Scaled Holding Inventory,MA,10.95
+3,0.99,3,Scaled Holding Inventory,SES,10.69
+3,0.99,3,Scaled Holding Inventory,CRO,10.74
+3,0.99,3,Scaled Holding Inventory,TSB,11.17
+3,0.99,3,Scaled Holding Inventory,SBA,10.67
+3,0.99,3,Scaled Holding Inventory,ES,10.73
+3,0.99,3,Scaled Holding Inventory,ARIMA,10.74
+3,0.99,3,Scaled Holding Inventory,ADIDA,10.48
+3,0.99,3,Scaled Holding Inventory,iMAPA,10.52
+3,0.99,3,Scaled Holding Inventory,LGBM,10.9
+3,0.99,3,Scaled Lost Sales,Naive,1.06
+3,0.99,3,Scaled Lost Sales,sNaive,2.49
+3,0.99,3,Scaled Lost Sales,Quant,11.33
+3,0.99,3,Scaled Lost Sales,MA,3.0
+3,0.99,3,Scaled Lost Sales,SES,3.03
+3,0.99,3,Scaled Lost Sales,CRO,3.58
+3,0.99,3,Scaled Lost Sales,TSB,2.65
+3,0.99,3,Scaled Lost Sales,SBA,3.63
+3,0.99,3,Scaled Lost Sales,ES,3.07
+3,0.99,3,Scaled Lost Sales,ARIMA,3.05
+3,0.99,3,Scaled Lost Sales,ADIDA,3.26
+3,0.99,3,Scaled Lost Sales,iMAPA,3.18
+3,0.99,3,Scaled Lost Sales,LGBM,3.71
+3,0.99,3,SL,Naive,1.0
+3,0.99,3,SL,sNaive,1.0
+3,0.99,3,SL,Quant,0.98
+3,0.99,3,SL,MA,1.0
+3,0.99,3,SL,SES,0.99
+3,0.99,3,SL,CRO,0.99
+3,0.99,3,SL,TSB,1.0
+3,0.99,3,SL,SBA,0.99
+3,0.99,3,SL,ES,0.99
+3,0.99,3,SL,ARIMA,0.99
+3,0.99,3,SL,ADIDA,0.99
+3,0.99,3,SL,iMAPA,0.99
+3,0.99,3,SL,LGBM,0.99
+3,0.99,3,Fill Rate,Naive,1.0
+3,0.99,3,Fill Rate,sNaive,0.99
+3,0.99,3,Fill Rate,Quant,0.97
+3,0.99,3,Fill Rate,MA,0.99
+3,0.99,3,Fill Rate,SES,0.99
+3,0.99,3,Fill Rate,CRO,0.99
+3,0.99,3,Fill Rate,TSB,0.99
+3,0.99,3,Fill Rate,SBA,0.99
+3,0.99,3,Fill Rate,ES,0.99
+3,0.99,3,Fill Rate,ARIMA,0.99
+3,0.99,3,Fill Rate,ADIDA,0.99
+3,0.99,3,Fill Rate,iMAPA,0.99
+3,0.99,3,Fill Rate,LGBM,0.99
+3,0.99,3,Ctot,Naive,230000.0
+3,0.99,3,Ctot,sNaive,357000.0
+3,0.99,3,Ctot,Quant,516000.0
+3,0.99,3,Ctot,MA,389000.0
+3,0.99,3,Ctot,SES,386000.0
+3,0.99,3,Ctot,CRO,416000.0
+3,0.99,3,Ctot,TSB,373000.0
+3,0.99,3,Ctot,SBA,418000.0
+3,0.99,3,Ctot,ES,405000.0
+3,0.99,3,Ctot,ARIMA,407000.0
+3,0.99,3,Ctot,ADIDA,402000.0
+3,0.99,3,Ctot,iMAPA,396000.0
+3,0.99,3,Ctot,LGBM,440000.0
+3,0.99,9,SPL,Naive,0.41
+3,0.99,9,SPL,sNaive,0.32
+3,0.99,9,SPL,Quant,0.62
+3,0.99,9,SPL,MA,0.3
+3,0.99,9,SPL,SES,0.29
+3,0.99,9,SPL,CRO,0.32
+3,0.99,9,SPL,TSB,0.31
+3,0.99,9,SPL,SBA,0.31
+3,0.99,9,SPL,ES,0.3
+3,0.99,9,SPL,ARIMA,0.3
+3,0.99,9,SPL,ADIDA,0.29
+3,0.99,9,SPL,iMAPA,0.29
+3,0.99,9,SPL,LGBM,0.31
+3,0.99,9,Scaled Holding Inventory,Naive,38.01
+3,0.99,9,Scaled Holding Inventory,sNaive,20.13
+3,0.99,9,Scaled Holding Inventory,Quant,12.38
+3,0.99,9,Scaled Holding Inventory,MA,17.69
+3,0.99,9,Scaled Holding Inventory,SES,16.95
+3,0.99,9,Scaled Holding Inventory,CRO,16.36
+3,0.99,9,Scaled Holding Inventory,TSB,18.39
+3,0.99,9,Scaled Holding Inventory,SBA,16.14
+3,0.99,9,Scaled Holding Inventory,ES,17.3
+3,0.99,9,Scaled Holding Inventory,ARIMA,17.19
+3,0.99,9,Scaled Holding Inventory,ADIDA,16.19
+3,0.99,9,Scaled Holding Inventory,iMAPA,16.37
+3,0.99,9,Scaled Holding Inventory,LGBM,16.09
+3,0.99,9,Scaled Lost Sales,Naive,0.58
+3,0.99,9,Scaled Lost Sales,sNaive,1.91
+3,0.99,9,Scaled Lost Sales,Quant,13.03
+3,0.99,9,Scaled Lost Sales,MA,2.78
+3,0.99,9,Scaled Lost Sales,SES,2.95
+3,0.99,9,Scaled Lost Sales,CRO,3.84
+3,0.99,9,Scaled Lost Sales,TSB,2.23
+3,0.99,9,Scaled Lost Sales,SBA,3.93
+3,0.99,9,Scaled Lost Sales,ES,3.0
+3,0.99,9,Scaled Lost Sales,ARIMA,3.05
+3,0.99,9,Scaled Lost Sales,ADIDA,3.39
+3,0.99,9,Scaled Lost Sales,iMAPA,3.26
+3,0.99,9,Scaled Lost Sales,LGBM,3.91
+3,0.99,9,SL,Naive,1.0
+3,0.99,9,SL,sNaive,1.0
+3,0.99,9,SL,Quant,0.98
+3,0.99,9,SL,MA,0.99
+3,0.99,9,SL,SES,0.99
+3,0.99,9,SL,CRO,0.99
+3,0.99,9,SL,TSB,1.0
+3,0.99,9,SL,SBA,0.99
+3,0.99,9,SL,ES,0.99
+3,0.99,9,SL,ARIMA,0.99
+3,0.99,9,SL,ADIDA,0.99
+3,0.99,9,SL,iMAPA,0.99
+3,0.99,9,SL,LGBM,0.99
+3,0.99,9,Fill Rate,Naive,1.0
+3,0.99,9,Fill Rate,sNaive,1.0
+3,0.99,9,Fill Rate,Quant,0.97
+3,0.99,9,Fill Rate,MA,0.99
+3,0.99,9,Fill Rate,SES,0.99
+3,0.99,9,Fill Rate,CRO,0.99
+3,0.99,9,Fill Rate,TSB,0.99
+3,0.99,9,Fill Rate,SBA,0.99
+3,0.99,9,Fill Rate,ES,0.99
+3,0.99,9,Fill Rate,ARIMA,0.99
+3,0.99,9,Fill Rate,ADIDA,0.99
+3,0.99,9,Fill Rate,iMAPA,0.99
+3,0.99,9,Fill Rate,LGBM,0.99
+3,0.99,9,Ctot,Naive,165000.0
+3,0.99,9,Ctot,sNaive,298000.0
+3,0.99,9,Ctot,Quant,538000.0
+3,0.99,9,Ctot,MA,343000.0
+3,0.99,9,Ctot,SES,341000.0
+3,0.99,9,Ctot,CRO,387000.0
+3,0.99,9,Ctot,TSB,322000.0
+3,0.99,9,Ctot,SBA,391000.0
+3,0.99,9,Ctot,ES,377000.0
+3,0.99,9,Ctot,ARIMA,385000.0
+3,0.99,9,Ctot,ADIDA,367000.0
+3,0.99,9,Ctot,iMAPA,355000.0
+3,0.99,9,Ctot,LGBM,439000.0
+7,0.9,3,SPL,Naive,2.23
+7,0.9,3,SPL,sNaive,1.48
+7,0.9,3,SPL,Quant,1.62
+7,0.9,3,SPL,MA,1.35
+7,0.9,3,SPL,SES,1.29
+7,0.9,3,SPL,CRO,1.46
+7,0.9,3,SPL,TSB,1.34
+7,0.9,3,SPL,SBA,1.46
+7,0.9,3,SPL,ES,1.3
+7,0.9,3,SPL,ARIMA,1.29
+7,0.9,3,SPL,ADIDA,1.28
+7,0.9,3,SPL,iMAPA,1.28
+7,0.9,3,SPL,LGBM,1.45
+7,0.9,3,Scaled Holding Inventory,Naive,22.15
+7,0.9,3,Scaled Holding Inventory,sNaive,12.43
+7,0.9,3,Scaled Holding Inventory,Quant,10.28
+7,0.9,3,Scaled Holding Inventory,MA,11.02
+7,0.9,3,Scaled Holding Inventory,SES,10.55
+7,0.9,3,Scaled Holding Inventory,CRO,10.38
+7,0.9,3,Scaled Holding Inventory,TSB,11.0
+7,0.9,3,Scaled Holding Inventory,SBA,10.29
+7,0.9,3,Scaled Holding Inventory,ES,10.62
+7,0.9,3,Scaled Holding Inventory,ARIMA,10.77
+7,0.9,3,Scaled Holding Inventory,ADIDA,10.14
+7,0.9,3,Scaled Holding Inventory,iMAPA,10.23
+7,0.9,3,Scaled Holding Inventory,LGBM,10.37
+7,0.9,3,Scaled Lost Sales,Naive,7.32
+7,0.9,3,Scaled Lost Sales,sNaive,11.25
+7,0.9,3,Scaled Lost Sales,Quant,18.18
+7,0.9,3,Scaled Lost Sales,MA,13.23
+7,0.9,3,Scaled Lost Sales,SES,13.62
+7,0.9,3,Scaled Lost Sales,CRO,15.58
+7,0.9,3,Scaled Lost Sales,TSB,12.99
+7,0.9,3,Scaled Lost Sales,SBA,15.76
+7,0.9,3,Scaled Lost Sales,ES,13.47
+7,0.9,3,Scaled Lost Sales,ARIMA,13.35
+7,0.9,3,Scaled Lost Sales,ADIDA,14.31
+7,0.9,3,Scaled Lost Sales,iMAPA,14.15
+7,0.9,3,Scaled Lost Sales,LGBM,15.54
+7,0.9,3,SL,Naive,0.99
+7,0.9,3,SL,sNaive,0.98
+7,0.9,3,SL,Quant,0.96
+7,0.9,3,SL,MA,0.97
+7,0.9,3,SL,SES,0.97
+7,0.9,3,SL,CRO,0.97
+7,0.9,3,SL,TSB,0.97
+7,0.9,3,SL,SBA,0.97
+7,0.9,3,SL,ES,0.97
+7,0.9,3,SL,ARIMA,0.97
+7,0.9,3,SL,ADIDA,0.97
+7,0.9,3,SL,iMAPA,0.97
+7,0.9,3,SL,LGBM,0.97
+7,0.9,3,Fill Rate,Naive,0.98
+7,0.9,3,Fill Rate,sNaive,0.97
+7,0.9,3,Fill Rate,Quant,0.95
+7,0.9,3,Fill Rate,MA,0.97
+7,0.9,3,Fill Rate,SES,0.97
+7,0.9,3,Fill Rate,CRO,0.96
+7,0.9,3,Fill Rate,TSB,0.97
+7,0.9,3,Fill Rate,SBA,0.96
+7,0.9,3,Fill Rate,ES,0.97
+7,0.9,3,Fill Rate,ARIMA,0.97
+7,0.9,3,Fill Rate,ADIDA,0.96
+7,0.9,3,Fill Rate,iMAPA,0.96
+7,0.9,3,Fill Rate,LGBM,0.96
+7,0.9,3,Ctot,Naive,215000.0
+7,0.9,3,Ctot,sNaive,281000.0
+7,0.9,3,Ctot,Quant,376000.0
+7,0.9,3,Ctot,MA,300000.0
+7,0.9,3,Ctot,SES,302000.0
+7,0.9,3,Ctot,CRO,328000.0
+7,0.9,3,Ctot,TSB,296000.0
+7,0.9,3,Ctot,SBA,331000.0
+7,0.9,3,Ctot,ES,306000.0
+7,0.9,3,Ctot,ARIMA,303000.0
+7,0.9,3,Ctot,ADIDA,311000.0
+7,0.9,3,Ctot,iMAPA,307000.0
+7,0.9,3,Ctot,LGBM,334000.0
+7,0.9,9,SPL,Naive,3.48
+7,0.9,9,SPL,sNaive,2.21
+7,0.9,9,SPL,Quant,2.55
+7,0.9,9,SPL,MA,2.04
+7,0.9,9,SPL,SES,1.93
+7,0.9,9,SPL,CRO,2.15
+7,0.9,9,SPL,TSB,2.01
+7,0.9,9,SPL,SBA,2.13
+7,0.9,9,SPL,ES,1.95
+7,0.9,9,SPL,ARIMA,1.92
+7,0.9,9,SPL,ADIDA,1.9
+7,0.9,9,SPL,iMAPA,1.9
+7,0.9,9,SPL,LGBM,2.06
+7,0.9,9,Scaled Holding Inventory,Naive,37.22
+7,0.9,9,Scaled Holding Inventory,sNaive,17.71
+7,0.9,9,Scaled Holding Inventory,Quant,12.87
+7,0.9,9,Scaled Holding Inventory,MA,15.28
+7,0.9,9,Scaled Holding Inventory,SES,14.32
+7,0.9,9,Scaled Holding Inventory,CRO,13.62
+7,0.9,9,Scaled Holding Inventory,TSB,15.23
+7,0.9,9,Scaled Holding Inventory,SBA,13.43
+7,0.9,9,Scaled Holding Inventory,ES,14.67
+7,0.9,9,Scaled Holding Inventory,ARIMA,15.09
+7,0.9,9,Scaled Holding Inventory,ADIDA,13.41
+7,0.9,9,Scaled Holding Inventory,iMAPA,13.63
+7,0.9,9,Scaled Holding Inventory,LGBM,13.21
+7,0.9,9,Scaled Lost Sales,Naive,5.0
+7,0.9,9,Scaled Lost Sales,sNaive,10.04
+7,0.9,9,Scaled Lost Sales,Quant,21.81
+7,0.9,9,Scaled Lost Sales,MA,13.3
+7,0.9,9,Scaled Lost Sales,SES,14.21
+7,0.9,9,Scaled Lost Sales,CRO,16.83
+7,0.9,9,Scaled Lost Sales,TSB,12.99
+7,0.9,9,Scaled Lost Sales,SBA,17.09
+7,0.9,9,Scaled Lost Sales,ES,13.77
+7,0.9,9,Scaled Lost Sales,ARIMA,13.89
+7,0.9,9,Scaled Lost Sales,ADIDA,15.34
+7,0.9,9,Scaled Lost Sales,iMAPA,15.12
+7,0.9,9,Scaled Lost Sales,LGBM,15.88
+7,0.9,9,SL,Naive,0.99
+7,0.9,9,SL,sNaive,0.98
+7,0.9,9,SL,Quant,0.96
+7,0.9,9,SL,MA,0.97
+7,0.9,9,SL,SES,0.97
+7,0.9,9,SL,CRO,0.96
+7,0.9,9,SL,TSB,0.97
+7,0.9,9,SL,SBA,0.96
+7,0.9,9,SL,ES,0.97
+7,0.9,9,SL,ARIMA,0.97
+7,0.9,9,SL,ADIDA,0.97
+7,0.9,9,SL,iMAPA,0.97
+7,0.9,9,SL,LGBM,0.97
+7,0.9,9,Fill Rate,Naive,0.99
+7,0.9,9,Fill Rate,sNaive,0.98
+7,0.9,9,Fill Rate,Quant,0.94
+7,0.9,9,Fill Rate,MA,0.97
+7,0.9,9,Fill Rate,SES,0.96
+7,0.9,9,Fill Rate,CRO,0.96
+7,0.9,9,Fill Rate,TSB,0.97
+7,0.9,9,Fill Rate,SBA,0.96
+7,0.9,9,Fill Rate,ES,0.96
+7,0.9,9,Fill Rate,ARIMA,0.96
+7,0.9,9,Fill Rate,ADIDA,0.96
+7,0.9,9,Fill Rate,iMAPA,0.96
+7,0.9,9,Fill Rate,LGBM,0.96
+7,0.9,9,Ctot,Naive,179000.0
+7,0.9,9,Ctot,sNaive,265000.0
+7,0.9,9,Ctot,Quant,417000.0
+7,0.9,9,Ctot,MA,298000.0
+7,0.9,9,Ctot,SES,306000.0
+7,0.9,9,Ctot,CRO,341000.0
+7,0.9,9,Ctot,TSB,294000.0
+7,0.9,9,Ctot,SBA,344000.0
+7,0.9,9,Ctot,ES,308000.0
+7,0.9,9,Ctot,ARIMA,307000.0
+7,0.9,9,Ctot,ADIDA,319000.0
+7,0.9,9,Ctot,iMAPA,314000.0
+7,0.9,9,Ctot,LGBM,340000.0
+7,0.95,3,SPL,Naive,1.33
+7,0.95,3,SPL,sNaive,0.93
+7,0.95,3,SPL,Quant,1.03
+7,0.95,3,SPL,MA,0.86
+7,0.95,3,SPL,SES,0.82
+7,0.95,3,SPL,CRO,0.93
+7,0.95,3,SPL,TSB,0.85
+7,0.95,3,SPL,SBA,0.93
+7,0.95,3,SPL,ES,0.83
+7,0.95,3,SPL,ARIMA,0.83
+7,0.95,3,SPL,ADIDA,0.83
+7,0.95,3,SPL,iMAPA,0.82
+7,0.95,3,SPL,LGBM,0.93
+7,0.95,3,Scaled Holding Inventory,Naive,24.38
+7,0.95,3,Scaled Holding Inventory,sNaive,14.35
+7,0.95,3,Scaled Holding Inventory,Quant,12.34
+7,0.95,3,Scaled Holding Inventory,MA,12.85
+7,0.95,3,Scaled Holding Inventory,SES,12.31
+7,0.95,3,Scaled Holding Inventory,CRO,12.31
+7,0.95,3,Scaled Holding Inventory,TSB,12.83
+7,0.95,3,Scaled Holding Inventory,SBA,12.19
+7,0.95,3,Scaled Holding Inventory,ES,12.4
+7,0.95,3,Scaled Holding Inventory,ARIMA,12.55
+7,0.95,3,Scaled Holding Inventory,ADIDA,11.92
+7,0.95,3,Scaled Holding Inventory,iMAPA,11.99
+7,0.95,3,Scaled Holding Inventory,LGBM,12.35
+7,0.95,3,Scaled Lost Sales,Naive,3.97
+7,0.95,3,Scaled Lost Sales,sNaive,6.11
+7,0.95,3,Scaled Lost Sales,Quant,10.57
+7,0.95,3,Scaled Lost Sales,MA,7.35
+7,0.95,3,Scaled Lost Sales,SES,7.67
+7,0.95,3,Scaled Lost Sales,CRO,8.82
+7,0.95,3,Scaled Lost Sales,TSB,7.23
+7,0.95,3,Scaled Lost Sales,SBA,8.96
+7,0.95,3,Scaled Lost Sales,ES,7.64
+7,0.95,3,Scaled Lost Sales,ARIMA,7.58
+7,0.95,3,Scaled Lost Sales,ADIDA,8.15
+7,0.95,3,Scaled Lost Sales,iMAPA,8.02
+7,0.95,3,Scaled Lost Sales,LGBM,8.99
+7,0.95,3,SL,Naive,0.99
+7,0.95,3,SL,sNaive,0.99
+7,0.95,3,SL,Quant,0.98
+7,0.95,3,SL,MA,0.99
+7,0.95,3,SL,SES,0.98
+7,0.95,3,SL,CRO,0.98
+7,0.95,3,SL,TSB,0.99
+7,0.95,3,SL,SBA,0.98
+7,0.95,3,SL,ES,0.98
+7,0.95,3,SL,ARIMA,0.98
+7,0.95,3,SL,ADIDA,0.98
+7,0.95,3,SL,iMAPA,0.98
+7,0.95,3,SL,LGBM,0.98
+7,0.95,3,Fill Rate,Naive,0.99
+7,0.95,3,Fill Rate,sNaive,0.98
+7,0.95,3,Fill Rate,Quant,0.97
+7,0.95,3,Fill Rate,MA,0.98
+7,0.95,3,Fill Rate,SES,0.98
+7,0.95,3,Fill Rate,CRO,0.98
+7,0.95,3,Fill Rate,TSB,0.98
+7,0.95,3,Fill Rate,SBA,0.98
+7,0.95,3,Fill Rate,ES,0.98
+7,0.95,3,Fill Rate,ARIMA,0.98
+7,0.95,3,Fill Rate,ADIDA,0.98
+7,0.95,3,Fill Rate,iMAPA,0.98
+7,0.95,3,Fill Rate,LGBM,0.98
+7,0.95,3,Ctot,Naive,173000.0
+7,0.95,3,Ctot,sNaive,226000.0
+7,0.95,3,Ctot,Quant,303000.0
+7,0.95,3,Ctot,MA,244000.0
+7,0.95,3,Ctot,SES,247000.0
+7,0.95,3,Ctot,CRO,269000.0
+7,0.95,3,Ctot,TSB,242000.0
+7,0.95,3,Ctot,SBA,270000.0
+7,0.95,3,Ctot,ES,253000.0
+7,0.95,3,Ctot,ARIMA,252000.0
+7,0.95,3,Ctot,ADIDA,256000.0
+7,0.95,3,Ctot,iMAPA,252000.0
+7,0.95,3,Ctot,LGBM,276000.0
+7,0.95,9,SPL,Naive,2.05
+7,0.95,9,SPL,sNaive,1.39
+7,0.95,9,SPL,Quant,1.62
+7,0.95,9,SPL,MA,1.3
+7,0.95,9,SPL,SES,1.23
+7,0.95,9,SPL,CRO,1.37
+7,0.95,9,SPL,TSB,1.29
+7,0.95,9,SPL,SBA,1.36
+7,0.95,9,SPL,ES,1.25
+7,0.95,9,SPL,ARIMA,1.23
+7,0.95,9,SPL,ADIDA,1.22
+7,0.95,9,SPL,iMAPA,1.21
+7,0.95,9,SPL,LGBM,1.32
+7,0.95,9,Scaled Holding Inventory,Naive,40.47
+7,0.95,9,Scaled Holding Inventory,sNaive,20.49
+7,0.95,9,Scaled Holding Inventory,Quant,15.66
+7,0.95,9,Scaled Holding Inventory,MA,17.91
+7,0.95,9,Scaled Holding Inventory,SES,16.81
+7,0.95,9,Scaled Holding Inventory,CRO,16.32
+7,0.95,9,Scaled Holding Inventory,TSB,17.91
+7,0.95,9,Scaled Holding Inventory,SBA,16.08
+7,0.95,9,Scaled Holding Inventory,ES,17.24
+7,0.95,9,Scaled Holding Inventory,ARIMA,17.63
+7,0.95,9,Scaled Holding Inventory,ADIDA,15.9
+7,0.95,9,Scaled Holding Inventory,iMAPA,16.12
+7,0.95,9,Scaled Holding Inventory,LGBM,15.96
+7,0.95,9,Scaled Lost Sales,Naive,2.76
+7,0.95,9,Scaled Lost Sales,sNaive,5.38
+7,0.95,9,Scaled Lost Sales,Quant,13.08
+7,0.95,9,Scaled Lost Sales,MA,7.37
+7,0.95,9,Scaled Lost Sales,SES,8.0
+7,0.95,9,Scaled Lost Sales,CRO,9.66
+7,0.95,9,Scaled Lost Sales,TSB,7.1
+7,0.95,9,Scaled Lost Sales,SBA,9.85
+7,0.95,9,Scaled Lost Sales,ES,7.87
+7,0.95,9,Scaled Lost Sales,ARIMA,7.96
+7,0.95,9,Scaled Lost Sales,ADIDA,8.81
+7,0.95,9,Scaled Lost Sales,iMAPA,8.61
+7,0.95,9,Scaled Lost Sales,LGBM,9.3
+7,0.95,9,SL,Naive,0.99
+7,0.95,9,SL,sNaive,0.99
+7,0.95,9,SL,Quant,0.98
+7,0.95,9,SL,MA,0.99
+7,0.95,9,SL,SES,0.98
+7,0.95,9,SL,CRO,0.98
+7,0.95,9,SL,TSB,0.99
+7,0.95,9,SL,SBA,0.98
+7,0.95,9,SL,ES,0.98
+7,0.95,9,SL,ARIMA,0.98
+7,0.95,9,SL,ADIDA,0.98
+7,0.95,9,SL,iMAPA,0.98
+7,0.95,9,SL,LGBM,0.98
+7,0.95,9,Fill Rate,Naive,0.99
+7,0.95,9,Fill Rate,sNaive,0.99
+7,0.95,9,Fill Rate,Quant,0.97
+7,0.95,9,Fill Rate,MA,0.98
+7,0.95,9,Fill Rate,SES,0.98
+7,0.95,9,Fill Rate,CRO,0.97
+7,0.95,9,Fill Rate,TSB,0.98
+7,0.95,9,Fill Rate,SBA,0.97
+7,0.95,9,Fill Rate,ES,0.98
+7,0.95,9,Fill Rate,ARIMA,0.98
+7,0.95,9,Fill Rate,ADIDA,0.98
+7,0.95,9,Fill Rate,iMAPA,0.98
+7,0.95,9,Fill Rate,LGBM,0.98
+7,0.95,9,Ctot,Naive,148000.0
+7,0.95,9,Ctot,sNaive,211000.0
+7,0.95,9,Ctot,Quant,332000.0
+7,0.95,9,Ctot,MA,239000.0
+7,0.95,9,Ctot,SES,245000.0
+7,0.95,9,Ctot,CRO,273000.0
+7,0.95,9,Ctot,TSB,235000.0
+7,0.95,9,Ctot,SBA,276000.0
+7,0.95,9,Ctot,ES,253000.0
+7,0.95,9,Ctot,ARIMA,253000.0
+7,0.95,9,Ctot,ADIDA,258000.0
+7,0.95,9,Ctot,iMAPA,253000.0
+7,0.95,9,Ctot,LGBM,281000.0
+7,0.99,3,SPL,Naive,0.38
+7,0.99,3,SPL,sNaive,0.3
+7,0.99,3,SPL,Quant,0.51
+7,0.99,3,SPL,MA,0.28
+7,0.99,3,SPL,SES,0.27
+7,0.99,3,SPL,CRO,0.3
+7,0.99,3,SPL,TSB,0.28
+7,0.99,3,SPL,SBA,0.3
+7,0.99,3,SPL,ES,0.27
+7,0.99,3,SPL,ARIMA,0.27
+7,0.99,3,SPL,ADIDA,0.27
+7,0.99,3,SPL,iMAPA,0.27
+7,0.99,3,SPL,LGBM,0.31
+7,0.99,3,Scaled Holding Inventory,Naive,28.23
+7,0.99,3,Scaled Holding Inventory,sNaive,18.03
+7,0.99,3,Scaled Holding Inventory,Quant,13.18
+7,0.99,3,Scaled Holding Inventory,MA,16.44
+7,0.99,3,Scaled Holding Inventory,SES,15.82
+7,0.99,3,Scaled Holding Inventory,CRO,15.89
+7,0.99,3,Scaled Holding Inventory,TSB,16.53
+7,0.99,3,Scaled Holding Inventory,SBA,15.74
+7,0.99,3,Scaled Holding Inventory,ES,15.96
+7,0.99,3,Scaled Holding Inventory,ARIMA,16.14
+7,0.99,3,Scaled Holding Inventory,ADIDA,15.44
+7,0.99,3,Scaled Holding Inventory,iMAPA,15.5
+7,0.99,3,Scaled Holding Inventory,LGBM,15.93
+7,0.99,3,Scaled Lost Sales,Naive,1.43
+7,0.99,3,Scaled Lost Sales,sNaive,2.13
+7,0.99,3,Scaled Lost Sales,Quant,8.98
+7,0.99,3,Scaled Lost Sales,MA,2.64
+7,0.99,3,Scaled Lost Sales,SES,2.77
+7,0.99,3,Scaled Lost Sales,CRO,3.35
+7,0.99,3,Scaled Lost Sales,TSB,2.54
+7,0.99,3,Scaled Lost Sales,SBA,3.41
+7,0.99,3,Scaled Lost Sales,ES,2.77
+7,0.99,3,Scaled Lost Sales,ARIMA,2.76
+7,0.99,3,Scaled Lost Sales,ADIDA,3.0
+7,0.99,3,Scaled Lost Sales,iMAPA,2.93
+7,0.99,3,Scaled Lost Sales,LGBM,3.51
+7,0.99,3,SL,Naive,1.0
+7,0.99,3,SL,sNaive,1.0
+7,0.99,3,SL,Quant,0.98
+7,0.99,3,SL,MA,0.99
+7,0.99,3,SL,SES,0.99
+7,0.99,3,SL,CRO,0.99
+7,0.99,3,SL,TSB,1.0
+7,0.99,3,SL,SBA,0.99
+7,0.99,3,SL,ES,0.99
+7,0.99,3,SL,ARIMA,0.99
+7,0.99,3,SL,ADIDA,0.99
+7,0.99,3,SL,iMAPA,0.99
+7,0.99,3,SL,LGBM,0.99
+7,0.99,3,Fill Rate,Naive,1.0
+7,0.99,3,Fill Rate,sNaive,0.99
+7,0.99,3,Fill Rate,Quant,0.98
+7,0.99,3,Fill Rate,MA,0.99
+7,0.99,3,Fill Rate,SES,0.99
+7,0.99,3,Fill Rate,CRO,0.99
+7,0.99,3,Fill Rate,TSB,0.99
+7,0.99,3,Fill Rate,SBA,0.99
+7,0.99,3,Fill Rate,ES,0.99
+7,0.99,3,Fill Rate,ARIMA,0.99
+7,0.99,3,Fill Rate,ADIDA,0.99
+7,0.99,3,Fill Rate,iMAPA,0.99
+7,0.99,3,Fill Rate,LGBM,0.99
+7,0.99,3,Ctot,Naive,147000.0
+7,0.99,3,Ctot,sNaive,187000.0
+7,0.99,3,Ctot,Quant,287000.0
+7,0.99,3,Ctot,MA,203000.0
+7,0.99,3,Ctot,SES,206000.0
+7,0.99,3,Ctot,CRO,222000.0
+7,0.99,3,Ctot,TSB,201000.0
+7,0.99,3,Ctot,SBA,223000.0
+7,0.99,3,Ctot,ES,211000.0
+7,0.99,3,Ctot,ARIMA,212000.0
+7,0.99,3,Ctot,ADIDA,213000.0
+7,0.99,3,Ctot,iMAPA,210000.0
+7,0.99,3,Ctot,LGBM,230000.0
+7,0.99,9,SPL,Naive,0.58
+7,0.99,9,SPL,sNaive,0.44
+7,0.99,9,SPL,Quant,0.86
+7,0.99,9,SPL,MA,0.42
+7,0.99,9,SPL,SES,0.4
+7,0.99,9,SPL,CRO,0.44
+7,0.99,9,SPL,TSB,0.42
+7,0.99,9,SPL,SBA,0.44
+7,0.99,9,SPL,ES,0.41
+7,0.99,9,SPL,ARIMA,0.41
+7,0.99,9,SPL,ADIDA,0.4
+7,0.99,9,SPL,iMAPA,0.4
+7,0.99,9,SPL,LGBM,0.43
+7,0.99,9,Scaled Holding Inventory,Naive,45.87
+7,0.99,9,Scaled Holding Inventory,sNaive,25.78
+7,0.99,9,Scaled Holding Inventory,Quant,16.82
+7,0.99,9,Scaled Holding Inventory,MA,23.05
+7,0.99,9,Scaled Holding Inventory,SES,21.8
+7,0.99,9,Scaled Holding Inventory,CRO,21.15
+7,0.99,9,Scaled Holding Inventory,TSB,23.26
+7,0.99,9,Scaled Holding Inventory,SBA,20.85
+7,0.99,9,Scaled Holding Inventory,ES,22.3
+7,0.99,9,Scaled Holding Inventory,ARIMA,22.74
+7,0.99,9,Scaled Holding Inventory,ADIDA,20.86
+7,0.99,9,Scaled Holding Inventory,iMAPA,21.07
+7,0.99,9,Scaled Holding Inventory,LGBM,20.58
+7,0.99,9,Scaled Lost Sales,Naive,1.06
+7,0.99,9,Scaled Lost Sales,sNaive,1.82
+7,0.99,9,Scaled Lost Sales,Quant,11.08
+7,0.99,9,Scaled Lost Sales,MA,2.65
+7,0.99,9,Scaled Lost Sales,SES,2.9
+7,0.99,9,Scaled Lost Sales,CRO,3.8
+7,0.99,9,Scaled Lost Sales,TSB,2.48
+7,0.99,9,Scaled Lost Sales,SBA,3.89
+7,0.99,9,Scaled Lost Sales,ES,2.96
+7,0.99,9,Scaled Lost Sales,ARIMA,3.04
+7,0.99,9,Scaled Lost Sales,ADIDA,3.29
+7,0.99,9,Scaled Lost Sales,iMAPA,3.18
+7,0.99,9,Scaled Lost Sales,LGBM,3.95
+7,0.99,9,SL,Naive,1.0
+7,0.99,9,SL,sNaive,1.0
+7,0.99,9,SL,Quant,0.98
+7,0.99,9,SL,MA,0.99
+7,0.99,9,SL,SES,0.99
+7,0.99,9,SL,CRO,0.99
+7,0.99,9,SL,TSB,1.0
+7,0.99,9,SL,SBA,0.99
+7,0.99,9,SL,ES,0.99
+7,0.99,9,SL,ARIMA,0.99
+7,0.99,9,SL,ADIDA,0.99
+7,0.99,9,SL,iMAPA,0.99
+7,0.99,9,SL,LGBM,0.99
+7,0.99,9,Fill Rate,Naive,1.0
+7,0.99,9,Fill Rate,sNaive,1.0
+7,0.99,9,Fill Rate,Quant,0.97
+7,0.99,9,Fill Rate,MA,0.99
+7,0.99,9,Fill Rate,SES,0.99
+7,0.99,9,Fill Rate,CRO,0.99
+7,0.99,9,Fill Rate,TSB,0.99
+7,0.99,9,Fill Rate,SBA,0.99
+7,0.99,9,Fill Rate,ES,0.99
+7,0.99,9,Fill Rate,ARIMA,0.99
+7,0.99,9,Fill Rate,ADIDA,0.99
+7,0.99,9,Fill Rate,iMAPA,0.99
+7,0.99,9,Fill Rate,LGBM,0.99
+7,0.99,9,Ctot,Naive,130000.0
+7,0.99,9,Ctot,sNaive,172000.0
+7,0.99,9,Ctot,Quant,312000.0
+7,0.99,9,Ctot,MA,194000.0
+7,0.99,9,Ctot,SES,200000.0
+7,0.99,9,Ctot,CRO,221000.0
+7,0.99,9,Ctot,TSB,192000.0
+7,0.99,9,Ctot,SBA,223000.0
+7,0.99,9,Ctot,ES,210000.0
+7,0.99,9,Ctot,ARIMA,212000.0
+7,0.99,9,Ctot,ADIDA,211000.0
+7,0.99,9,Ctot,iMAPA,206000.0
+7,0.99,9,Ctot,LGBM,236000.0
+14,0.9,3,SPL,Naive,3.75
+14,0.9,3,SPL,sNaive,2.36
+14,0.9,3,SPL,Quant,2.68
+14,0.9,3,SPL,MA,2.18
+14,0.9,3,SPL,SES,2.06
+14,0.9,3,SPL,CRO,2.3
+14,0.9,3,SPL,TSB,2.16
+14,0.9,3,SPL,SBA,2.28
+14,0.9,3,SPL,ES,2.09
+14,0.9,3,SPL,ARIMA,2.05
+14,0.9,3,SPL,ADIDA,2.03
+14,0.9,3,SPL,iMAPA,2.03
+14,0.9,3,SPL,LGBM,2.2
+14,0.9,3,Scaled Holding Inventory,Naive,35.73
+14,0.9,3,Scaled Holding Inventory,sNaive,19.77
+14,0.9,3,Scaled Holding Inventory,Quant,16.65
+14,0.9,3,Scaled Holding Inventory,MA,18.32
+14,0.9,3,Scaled Holding Inventory,SES,17.32
+14,0.9,3,Scaled Holding Inventory,CRO,17.04
+14,0.9,3,Scaled Holding Inventory,TSB,18.04
+14,0.9,3,Scaled Holding Inventory,SBA,16.85
+14,0.9,3,Scaled Holding Inventory,ES,17.65
+14,0.9,3,Scaled Holding Inventory,ARIMA,17.59
+14,0.9,3,Scaled Holding Inventory,ADIDA,16.66
+14,0.9,3,Scaled Holding Inventory,iMAPA,16.81
+14,0.9,3,Scaled Holding Inventory,LGBM,16.65
+14,0.9,3,Scaled Lost Sales,Naive,8.19
+14,0.9,3,Scaled Lost Sales,sNaive,11.01
+14,0.9,3,Scaled Lost Sales,Quant,16.69
+14,0.9,3,Scaled Lost Sales,MA,10.98
+14,0.9,3,Scaled Lost Sales,SES,11.64
+14,0.9,3,Scaled Lost Sales,CRO,13.67
+14,0.9,3,Scaled Lost Sales,TSB,11.73
+14,0.9,3,Scaled Lost Sales,SBA,13.83
+14,0.9,3,Scaled Lost Sales,ES,11.56
+14,0.9,3,Scaled Lost Sales,ARIMA,11.57
+14,0.9,3,Scaled Lost Sales,ADIDA,12.25
+14,0.9,3,Scaled Lost Sales,iMAPA,12.09
+14,0.9,3,Scaled Lost Sales,LGBM,13.49
+14,0.9,3,SL,Naive,0.98
+14,0.9,3,SL,sNaive,0.98
+14,0.9,3,SL,Quant,0.97
+14,0.9,3,SL,MA,0.98
+14,0.9,3,SL,SES,0.97
+14,0.9,3,SL,CRO,0.97
+14,0.9,3,SL,TSB,0.97
+14,0.9,3,SL,SBA,0.97
+14,0.9,3,SL,ES,0.97
+14,0.9,3,SL,ARIMA,0.97
+14,0.9,3,SL,ADIDA,0.97
+14,0.9,3,SL,iMAPA,0.97
+14,0.9,3,SL,LGBM,0.97
+14,0.9,3,Fill Rate,Naive,0.98
+14,0.9,3,Fill Rate,sNaive,0.97
+14,0.9,3,Fill Rate,Quant,0.96
+14,0.9,3,Fill Rate,MA,0.97
+14,0.9,3,Fill Rate,SES,0.97
+14,0.9,3,Fill Rate,CRO,0.96
+14,0.9,3,Fill Rate,TSB,0.97
+14,0.9,3,Fill Rate,SBA,0.96
+14,0.9,3,Fill Rate,ES,0.97
+14,0.9,3,Fill Rate,ARIMA,0.97
+14,0.9,3,Fill Rate,ADIDA,0.97
+14,0.9,3,Fill Rate,iMAPA,0.97
+14,0.9,3,Fill Rate,LGBM,0.96
+14,0.9,3,Ctot,Naive,187000.0
+14,0.9,3,Ctot,sNaive,214000.0
+14,0.9,3,Ctot,Quant,279000.0
+14,0.9,3,Ctot,MA,214000.0
+14,0.9,3,Ctot,SES,217000.0
+14,0.9,3,Ctot,CRO,239000.0
+14,0.9,3,Ctot,TSB,219000.0
+14,0.9,3,Ctot,SBA,241000.0
+14,0.9,3,Ctot,ES,219000.0
+14,0.9,3,Ctot,ARIMA,216000.0
+14,0.9,3,Ctot,ADIDA,221000.0
+14,0.9,3,Ctot,iMAPA,220000.0
+14,0.9,3,Ctot,LGBM,238000.0
+14,0.9,9,SPL,Naive,4.99
+14,0.9,9,SPL,sNaive,3.09
+14,0.9,9,SPL,Quant,3.58
+14,0.9,9,SPL,MA,2.86
+14,0.9,9,SPL,SES,2.69
+14,0.9,9,SPL,CRO,2.96
+14,0.9,9,SPL,TSB,2.84
+14,0.9,9,SPL,SBA,2.92
+14,0.9,9,SPL,ES,2.74
+14,0.9,9,SPL,ARIMA,2.68
+14,0.9,9,SPL,ADIDA,2.64
+14,0.9,9,SPL,iMAPA,2.64
+14,0.9,9,SPL,LGBM,2.74
+14,0.9,9,Scaled Holding Inventory,Naive,49.24
+14,0.9,9,Scaled Holding Inventory,sNaive,24.53
+14,0.9,9,Scaled Holding Inventory,Quant,19.06
+14,0.9,9,Scaled Holding Inventory,MA,22.34
+14,0.9,9,Scaled Holding Inventory,SES,20.81
+14,0.9,9,Scaled Holding Inventory,CRO,19.96
+14,0.9,9,Scaled Holding Inventory,TSB,22.0
+14,0.9,9,Scaled Holding Inventory,SBA,19.66
+14,0.9,9,Scaled Holding Inventory,ES,21.72
+14,0.9,9,Scaled Holding Inventory,ARIMA,21.59
+14,0.9,9,Scaled Holding Inventory,ADIDA,19.67
+14,0.9,9,Scaled Holding Inventory,iMAPA,19.94
+14,0.9,9,Scaled Holding Inventory,LGBM,18.99
+14,0.9,9,Scaled Lost Sales,Naive,6.86
+14,0.9,9,Scaled Lost Sales,sNaive,10.8
+14,0.9,9,Scaled Lost Sales,Quant,19.34
+14,0.9,9,Scaled Lost Sales,MA,11.16
+14,0.9,9,Scaled Lost Sales,SES,12.26
+14,0.9,9,Scaled Lost Sales,CRO,14.6
+14,0.9,9,Scaled Lost Sales,TSB,12.08
+14,0.9,9,Scaled Lost Sales,SBA,14.82
+14,0.9,9,Scaled Lost Sales,ES,12.15
+14,0.9,9,Scaled Lost Sales,ARIMA,12.25
+14,0.9,9,Scaled Lost Sales,ADIDA,13.11
+14,0.9,9,Scaled Lost Sales,iMAPA,12.91
+14,0.9,9,Scaled Lost Sales,LGBM,14.07
+14,0.9,9,SL,Naive,0.99
+14,0.9,9,SL,sNaive,0.98
+14,0.9,9,SL,Quant,0.96
+14,0.9,9,SL,MA,0.98
+14,0.9,9,SL,SES,0.97
+14,0.9,9,SL,CRO,0.97
+14,0.9,9,SL,TSB,0.97
+14,0.9,9,SL,SBA,0.97
+14,0.9,9,SL,ES,0.97
+14,0.9,9,SL,ARIMA,0.97
+14,0.9,9,SL,ADIDA,0.97
+14,0.9,9,SL,iMAPA,0.97
+14,0.9,9,SL,LGBM,0.97
+14,0.9,9,Fill Rate,Naive,0.98
+14,0.9,9,Fill Rate,sNaive,0.97
+14,0.9,9,Fill Rate,Quant,0.96
+14,0.9,9,Fill Rate,MA,0.97
+14,0.9,9,Fill Rate,SES,0.97
+14,0.9,9,Fill Rate,CRO,0.96
+14,0.9,9,Fill Rate,TSB,0.97
+14,0.9,9,Fill Rate,SBA,0.96
+14,0.9,9,Fill Rate,ES,0.97
+14,0.9,9,Fill Rate,ARIMA,0.97
+14,0.9,9,Fill Rate,ADIDA,0.97
+14,0.9,9,Fill Rate,iMAPA,0.97
+14,0.9,9,Fill Rate,LGBM,0.96
+14,0.9,9,Ctot,Naive,176000.0
+14,0.9,9,Ctot,sNaive,217000.0
+14,0.9,9,Ctot,Quant,313000.0
+14,0.9,9,Ctot,MA,220000.0
+14,0.9,9,Ctot,SES,227000.0
+14,0.9,9,Ctot,CRO,251000.0
+14,0.9,9,Ctot,TSB,226000.0
+14,0.9,9,Ctot,SBA,253000.0
+14,0.9,9,Ctot,ES,228000.0
+14,0.9,9,Ctot,ARIMA,227000.0
+14,0.9,9,Ctot,ADIDA,233000.0
+14,0.9,9,Ctot,iMAPA,231000.0
+14,0.9,9,Ctot,LGBM,248000.0
+14,0.95,3,SPL,Naive,2.24
+14,0.95,3,SPL,sNaive,1.51
+14,0.95,3,SPL,Quant,1.69
+14,0.95,3,SPL,MA,1.41
+14,0.95,3,SPL,SES,1.34
+14,0.95,3,SPL,CRO,1.49
+14,0.95,3,SPL,TSB,1.4
+14,0.95,3,SPL,SBA,1.48
+14,0.95,3,SPL,ES,1.36
+14,0.95,3,SPL,ARIMA,1.34
+14,0.95,3,SPL,ADIDA,1.33
+14,0.95,3,SPL,iMAPA,1.32
+14,0.95,3,SPL,LGBM,1.43
+14,0.95,3,Scaled Holding Inventory,Naive,38.95
+14,0.95,3,Scaled Holding Inventory,sNaive,22.54
+14,0.95,3,Scaled Holding Inventory,Quant,19.69
+14,0.95,3,Scaled Holding Inventory,MA,20.95
+14,0.95,3,Scaled Holding Inventory,SES,19.85
+14,0.95,3,Scaled Holding Inventory,CRO,19.76
+14,0.95,3,Scaled Holding Inventory,TSB,20.73
+14,0.95,3,Scaled Holding Inventory,SBA,19.52
+14,0.95,3,Scaled Holding Inventory,ES,20.23
+14,0.95,3,Scaled Holding Inventory,ARIMA,20.14
+14,0.95,3,Scaled Holding Inventory,ADIDA,19.2
+14,0.95,3,Scaled Holding Inventory,iMAPA,19.33
+14,0.95,3,Scaled Holding Inventory,LGBM,19.38
+14,0.95,3,Scaled Lost Sales,Naive,4.75
+14,0.95,3,Scaled Lost Sales,sNaive,6.4
+14,0.95,3,Scaled Lost Sales,Quant,9.66
+14,0.95,3,Scaled Lost Sales,MA,6.45
+14,0.95,3,Scaled Lost Sales,SES,6.91
+14,0.95,3,Scaled Lost Sales,CRO,8.24
+14,0.95,3,Scaled Lost Sales,TSB,6.92
+14,0.95,3,Scaled Lost Sales,SBA,8.35
+14,0.95,3,Scaled Lost Sales,ES,6.97
+14,0.95,3,Scaled Lost Sales,ARIMA,6.97
+14,0.95,3,Scaled Lost Sales,ADIDA,7.35
+14,0.95,3,Scaled Lost Sales,iMAPA,7.22
+14,0.95,3,Scaled Lost Sales,LGBM,8.26
+14,0.95,3,SL,Naive,0.99
+14,0.95,3,SL,sNaive,0.99
+14,0.95,3,SL,Quant,0.98
+14,0.95,3,SL,MA,0.99
+14,0.95,3,SL,SES,0.99
+14,0.95,3,SL,CRO,0.98
+14,0.95,3,SL,TSB,0.99
+14,0.95,3,SL,SBA,0.98
+14,0.95,3,SL,ES,0.99
+14,0.95,3,SL,ARIMA,0.99
+14,0.95,3,SL,ADIDA,0.98
+14,0.95,3,SL,iMAPA,0.98
+14,0.95,3,SL,LGBM,0.98
+14,0.95,3,Fill Rate,Naive,0.99
+14,0.95,3,Fill Rate,sNaive,0.98
+14,0.95,3,Fill Rate,Quant,0.98
+14,0.95,3,Fill Rate,MA,0.98
+14,0.95,3,Fill Rate,SES,0.98
+14,0.95,3,Fill Rate,CRO,0.98
+14,0.95,3,Fill Rate,TSB,0.98
+14,0.95,3,Fill Rate,SBA,0.98
+14,0.95,3,Fill Rate,ES,0.98
+14,0.95,3,Fill Rate,ARIMA,0.98
+14,0.95,3,Fill Rate,ADIDA,0.98
+14,0.95,3,Fill Rate,iMAPA,0.98
+14,0.95,3,Fill Rate,LGBM,0.98
+14,0.95,3,Ctot,Naive,146000.0
+14,0.95,3,Ctot,sNaive,168000.0
+14,0.95,3,Ctot,Quant,211000.0
+14,0.95,3,Ctot,MA,169000.0
+14,0.95,3,Ctot,SES,172000.0
+14,0.95,3,Ctot,CRO,189000.0
+14,0.95,3,Ctot,TSB,172000.0
+14,0.95,3,Ctot,SBA,190000.0
+14,0.95,3,Ctot,ES,176000.0
+14,0.95,3,Ctot,ARIMA,174000.0
+14,0.95,3,Ctot,ADIDA,176000.0
+14,0.95,3,Ctot,iMAPA,174000.0
+14,0.95,3,Ctot,LGBM,190000.0
+14,0.95,9,SPL,Naive,2.97
+14,0.95,9,SPL,sNaive,1.97
+14,0.95,9,SPL,Quant,2.25
+14,0.95,9,SPL,MA,1.83
+14,0.95,9,SPL,SES,1.74
+14,0.95,9,SPL,CRO,1.92
+14,0.95,9,SPL,TSB,1.84
+14,0.95,9,SPL,SBA,1.89
+14,0.95,9,SPL,ES,1.78
+14,0.95,9,SPL,ARIMA,1.75
+14,0.95,9,SPL,ADIDA,1.72
+14,0.95,9,SPL,iMAPA,1.72
+14,0.95,9,SPL,LGBM,1.78
+14,0.95,9,Scaled Holding Inventory,Naive,53.34
+14,0.95,9,Scaled Holding Inventory,sNaive,28.12
+14,0.95,9,Scaled Holding Inventory,Quant,22.82
+14,0.95,9,Scaled Holding Inventory,MA,25.75
+14,0.95,9,Scaled Holding Inventory,SES,24.04
+14,0.95,9,Scaled Holding Inventory,CRO,23.4
+14,0.95,9,Scaled Holding Inventory,TSB,25.47
+14,0.95,9,Scaled Holding Inventory,SBA,23.03
+14,0.95,9,Scaled Holding Inventory,ES,25.05
+14,0.95,9,Scaled Holding Inventory,ARIMA,24.88
+14,0.95,9,Scaled Holding Inventory,ADIDA,22.93
+14,0.95,9,Scaled Holding Inventory,iMAPA,23.17
+14,0.95,9,Scaled Holding Inventory,LGBM,22.32
+14,0.95,9,Scaled Lost Sales,Naive,4.04
+14,0.95,9,Scaled Lost Sales,sNaive,6.23
+14,0.95,9,Scaled Lost Sales,Quant,11.33
+14,0.95,9,Scaled Lost Sales,MA,6.49
+14,0.95,9,Scaled Lost Sales,SES,7.25
+14,0.95,9,Scaled Lost Sales,CRO,8.85
+14,0.95,9,Scaled Lost Sales,TSB,7.09
+14,0.95,9,Scaled Lost Sales,SBA,9.01
+14,0.95,9,Scaled Lost Sales,ES,7.33
+14,0.95,9,Scaled Lost Sales,ARIMA,7.41
+14,0.95,9,Scaled Lost Sales,ADIDA,7.85
+14,0.95,9,Scaled Lost Sales,iMAPA,7.69
+14,0.95,9,Scaled Lost Sales,LGBM,8.67
+14,0.95,9,SL,Naive,0.99
+14,0.95,9,SL,sNaive,0.99
+14,0.95,9,SL,Quant,0.98
+14,0.95,9,SL,MA,0.99
+14,0.95,9,SL,SES,0.98
+14,0.95,9,SL,CRO,0.98
+14,0.95,9,SL,TSB,0.98
+14,0.95,9,SL,SBA,0.98
+14,0.95,9,SL,ES,0.98
+14,0.95,9,SL,ARIMA,0.98
+14,0.95,9,SL,ADIDA,0.98
+14,0.95,9,SL,iMAPA,0.98
+14,0.95,9,SL,LGBM,0.98
+14,0.95,9,Fill Rate,Naive,0.99
+14,0.95,9,Fill Rate,sNaive,0.98
+14,0.95,9,Fill Rate,Quant,0.97
+14,0.95,9,Fill Rate,MA,0.98
+14,0.95,9,Fill Rate,SES,0.98
+14,0.95,9,Fill Rate,CRO,0.98
+14,0.95,9,Fill Rate,TSB,0.98
+14,0.95,9,Fill Rate,SBA,0.98
+14,0.95,9,Fill Rate,ES,0.98
+14,0.95,9,Fill Rate,ARIMA,0.98
+14,0.95,9,Fill Rate,ADIDA,0.98
+14,0.95,9,Fill Rate,iMAPA,0.98
+14,0.95,9,Fill Rate,LGBM,0.98
+14,0.95,9,Ctot,Naive,141000.0
+14,0.95,9,Ctot,sNaive,168000.0
+14,0.95,9,Ctot,Quant,234000.0
+14,0.95,9,Ctot,MA,172000.0
+14,0.95,9,Ctot,SES,177000.0
+14,0.95,9,Ctot,CRO,196000.0
+14,0.95,9,Ctot,TSB,177000.0
+14,0.95,9,Ctot,SBA,198000.0
+14,0.95,9,Ctot,ES,182000.0
+14,0.95,9,Ctot,ARIMA,182000.0
+14,0.95,9,Ctot,ADIDA,183000.0
+14,0.95,9,Ctot,iMAPA,181000.0
+14,0.95,9,Ctot,LGBM,197000.0
+14,0.99,3,SPL,Naive,0.7
+14,0.99,3,SPL,sNaive,0.53
+14,0.99,3,SPL,Quant,0.87
+14,0.99,3,SPL,MA,0.5
+14,0.99,3,SPL,SES,0.48
+14,0.99,3,SPL,CRO,0.54
+14,0.99,3,SPL,TSB,0.5
+14,0.99,3,SPL,SBA,0.54
+14,0.99,3,SPL,ES,0.49
+14,0.99,3,SPL,ARIMA,0.49
+14,0.99,3,SPL,ADIDA,0.49
+14,0.99,3,SPL,iMAPA,0.48
+14,0.99,3,SPL,LGBM,0.52
+14,0.99,3,Scaled Holding Inventory,Naive,43.79
+14,0.99,3,Scaled Holding Inventory,sNaive,27.35
+14,0.99,3,Scaled Holding Inventory,Quant,20.94
+14,0.99,3,Scaled Holding Inventory,MA,25.64
+14,0.99,3,Scaled Holding Inventory,SES,24.39
+14,0.99,3,Scaled Holding Inventory,CRO,24.22
+14,0.99,3,Scaled Holding Inventory,TSB,25.49
+14,0.99,3,Scaled Holding Inventory,SBA,23.92
+14,0.99,3,Scaled Holding Inventory,ES,24.84
+14,0.99,3,Scaled Holding Inventory,ARIMA,24.83
+14,0.99,3,Scaled Holding Inventory,ADIDA,23.74
+14,0.99,3,Scaled Holding Inventory,iMAPA,23.85
+14,0.99,3,Scaled Holding Inventory,LGBM,23.69
+14,0.99,3,Scaled Lost Sales,Naive,2.16
+14,0.99,3,Scaled Lost Sales,sNaive,2.8
+14,0.99,3,Scaled Lost Sales,Quant,8.14
+14,0.99,3,Scaled Lost Sales,MA,2.83
+14,0.99,3,Scaled Lost Sales,SES,3.09
+14,0.99,3,Scaled Lost Sales,CRO,3.81
+14,0.99,3,Scaled Lost Sales,TSB,3.06
+14,0.99,3,Scaled Lost Sales,SBA,3.87
+14,0.99,3,Scaled Lost Sales,ES,3.12
+14,0.99,3,Scaled Lost Sales,ARIMA,3.14
+14,0.99,3,Scaled Lost Sales,ADIDA,3.33
+14,0.99,3,Scaled Lost Sales,iMAPA,3.26
+14,0.99,3,Scaled Lost Sales,LGBM,3.96
+14,0.99,3,SL,Naive,1.0
+14,0.99,3,SL,sNaive,0.99
+14,0.99,3,SL,Quant,0.98
+14,0.99,3,SL,MA,0.99
+14,0.99,3,SL,SES,0.99
+14,0.99,3,SL,CRO,0.99
+14,0.99,3,SL,TSB,0.99
+14,0.99,3,SL,SBA,0.99
+14,0.99,3,SL,ES,0.99
+14,0.99,3,SL,ARIMA,0.99
+14,0.99,3,SL,ADIDA,0.99
+14,0.99,3,SL,iMAPA,0.99
+14,0.99,3,SL,LGBM,0.99
+14,0.99,3,Fill Rate,Naive,0.99
+14,0.99,3,Fill Rate,sNaive,0.99
+14,0.99,3,Fill Rate,Quant,0.98
+14,0.99,3,Fill Rate,MA,0.99
+14,0.99,3,Fill Rate,SES,0.99
+14,0.99,3,Fill Rate,CRO,0.99
+14,0.99,3,Fill Rate,TSB,0.99
+14,0.99,3,Fill Rate,SBA,0.99
+14,0.99,3,Fill Rate,ES,0.99
+14,0.99,3,Fill Rate,ARIMA,0.99
+14,0.99,3,Fill Rate,ADIDA,0.99
+14,0.99,3,Fill Rate,iMAPA,0.99
+14,0.99,3,Fill Rate,LGBM,0.99
+14,0.99,3,Ctot,Naive,119000.0
+14,0.99,3,Ctot,sNaive,135000.0
+14,0.99,3,Ctot,Quant,197000.0
+14,0.99,3,Ctot,MA,136000.0
+14,0.99,3,Ctot,SES,139000.0
+14,0.99,3,Ctot,CRO,150000.0
+14,0.99,3,Ctot,TSB,138000.0
+14,0.99,3,Ctot,SBA,151000.0
+14,0.99,3,Ctot,ES,142000.0
+14,0.99,3,Ctot,ARIMA,142000.0
+14,0.99,3,Ctot,ADIDA,142000.0
+14,0.99,3,Ctot,iMAPA,141000.0
+14,0.99,3,Ctot,LGBM,154000.0
+14,0.99,9,SPL,Naive,0.92
+14,0.99,9,SPL,sNaive,0.68
+14,0.99,9,SPL,Quant,1.17
+14,0.99,9,SPL,MA,0.65
+14,0.99,9,SPL,SES,0.62
+14,0.99,9,SPL,CRO,0.69
+14,0.99,9,SPL,TSB,0.65
+14,0.99,9,SPL,SBA,0.68
+14,0.99,9,SPL,ES,0.64
+14,0.99,9,SPL,ARIMA,0.64
+14,0.99,9,SPL,ADIDA,0.62
+14,0.99,9,SPL,iMAPA,0.62
+14,0.99,9,SPL,LGBM,0.65
+14,0.99,9,Scaled Holding Inventory,Naive,59.32
+14,0.99,9,Scaled Holding Inventory,sNaive,34.13
+14,0.99,9,Scaled Holding Inventory,Quant,24.4
+14,0.99,9,Scaled Holding Inventory,MA,31.57
+14,0.99,9,Scaled Holding Inventory,SES,29.65
+14,0.99,9,Scaled Holding Inventory,CRO,28.72
+14,0.99,9,Scaled Holding Inventory,TSB,31.45
+14,0.99,9,Scaled Holding Inventory,SBA,28.27
+14,0.99,9,Scaled Holding Inventory,ES,30.79
+14,0.99,9,Scaled Holding Inventory,ARIMA,30.66
+14,0.99,9,Scaled Holding Inventory,ADIDA,28.42
+14,0.99,9,Scaled Holding Inventory,iMAPA,28.7
+14,0.99,9,Scaled Holding Inventory,LGBM,27.24
+14,0.99,9,Scaled Lost Sales,Naive,1.94
+14,0.99,9,Scaled Lost Sales,sNaive,2.79
+14,0.99,9,Scaled Lost Sales,Quant,9.49
+14,0.99,9,Scaled Lost Sales,MA,2.92
+14,0.99,9,Scaled Lost Sales,SES,3.32
+14,0.99,9,Scaled Lost Sales,CRO,4.28
+14,0.99,9,Scaled Lost Sales,TSB,3.24
+14,0.99,9,Scaled Lost Sales,SBA,4.37
+14,0.99,9,Scaled Lost Sales,ES,3.41
+14,0.99,9,Scaled Lost Sales,ARIMA,3.54
+14,0.99,9,Scaled Lost Sales,ADIDA,3.68
+14,0.99,9,Scaled Lost Sales,iMAPA,3.58
+14,0.99,9,Scaled Lost Sales,LGBM,4.43
+14,0.99,9,SL,Naive,1.0
+14,0.99,9,SL,sNaive,0.99
+14,0.99,9,SL,Quant,0.98
+14,0.99,9,SL,MA,0.99
+14,0.99,9,SL,SES,0.99
+14,0.99,9,SL,CRO,0.99
+14,0.99,9,SL,TSB,0.99
+14,0.99,9,SL,SBA,0.99
+14,0.99,9,SL,ES,0.99
+14,0.99,9,SL,ARIMA,0.99
+14,0.99,9,SL,ADIDA,0.99
+14,0.99,9,SL,iMAPA,0.99
+14,0.99,9,SL,LGBM,0.99
+14,0.99,9,Fill Rate,Naive,1.0
+14,0.99,9,Fill Rate,sNaive,0.99
+14,0.99,9,Fill Rate,Quant,0.98
+14,0.99,9,Fill Rate,MA,0.99
+14,0.99,9,Fill Rate,SES,0.99
+14,0.99,9,Fill Rate,CRO,0.99
+14,0.99,9,Fill Rate,TSB,0.99
+14,0.99,9,Fill Rate,SBA,0.99
+14,0.99,9,Fill Rate,ES,0.99
+14,0.99,9,Fill Rate,ARIMA,0.99
+14,0.99,9,Fill Rate,ADIDA,0.99
+14,0.99,9,Fill Rate,iMAPA,0.99
+14,0.99,9,Fill Rate,LGBM,0.99
+14,0.99,9,Ctot,Naive,119000.0
+14,0.99,9,Ctot,sNaive,136000.0
+14,0.99,9,Ctot,Quant,215000.0
+14,0.99,9,Ctot,MA,139000.0
+14,0.99,9,Ctot,SES,143000.0
+14,0.99,9,Ctot,CRO,156000.0
+14,0.99,9,Ctot,TSB,142000.0
+14,0.99,9,Ctot,SBA,157000.0
+14,0.99,9,Ctot,ES,148000.0
+14,0.99,9,Ctot,ARIMA,149000.0
+14,0.99,9,Ctot,ADIDA,148000.0
+14,0.99,9,Ctot,iMAPA,147000.0
+14,0.99,9,Ctot,LGBM,161000.0
+21,0.9,3,SPL,Naive,5.32
+21,0.9,3,SPL,sNaive,3.29
+21,0.9,3,SPL,Quant,3.77
+21,0.9,3,SPL,MA,3.04
+21,0.9,3,SPL,SES,2.86
+21,0.9,3,SPL,CRO,3.12
+21,0.9,3,SPL,TSB,3.03
+21,0.9,3,SPL,SBA,3.08
+21,0.9,3,SPL,ES,2.9
+21,0.9,3,SPL,ARIMA,2.85
+21,0.9,3,SPL,ADIDA,2.8
+21,0.9,3,SPL,iMAPA,2.8
+21,0.9,3,SPL,LGBM,2.89
+21,0.9,3,Scaled Holding Inventory,Naive,48.59
+21,0.9,3,Scaled Holding Inventory,sNaive,26.93
+21,0.9,3,Scaled Holding Inventory,Quant,22.74
+21,0.9,3,Scaled Holding Inventory,MA,24.85
+21,0.9,3,Scaled Holding Inventory,SES,23.72
+21,0.9,3,Scaled Holding Inventory,CRO,23.2
+21,0.9,3,Scaled Holding Inventory,TSB,24.63
+21,0.9,3,Scaled Holding Inventory,SBA,22.91
+21,0.9,3,Scaled Holding Inventory,ES,24.04
+21,0.9,3,Scaled Holding Inventory,ARIMA,24.08
+21,0.9,3,Scaled Holding Inventory,ADIDA,22.82
+21,0.9,3,Scaled Holding Inventory,iMAPA,23.03
+21,0.9,3,Scaled Holding Inventory,LGBM,22.37
+21,0.9,3,Scaled Lost Sales,Naive,9.09
+21,0.9,3,Scaled Lost Sales,sNaive,11.44
+21,0.9,3,Scaled Lost Sales,Quant,16.02
+21,0.9,3,Scaled Lost Sales,MA,11.22
+21,0.9,3,Scaled Lost Sales,SES,11.28
+21,0.9,3,Scaled Lost Sales,CRO,13.18
+21,0.9,3,Scaled Lost Sales,TSB,12.01
+21,0.9,3,Scaled Lost Sales,SBA,13.31
+21,0.9,3,Scaled Lost Sales,ES,11.28
+21,0.9,3,Scaled Lost Sales,ARIMA,11.12
+21,0.9,3,Scaled Lost Sales,ADIDA,11.7
+21,0.9,3,Scaled Lost Sales,iMAPA,11.59
+21,0.9,3,Scaled Lost Sales,LGBM,12.82
+21,0.9,3,SL,Naive,0.98
+21,0.9,3,SL,sNaive,0.97
+21,0.9,3,SL,Quant,0.97
+21,0.9,3,SL,MA,0.97
+21,0.9,3,SL,SES,0.97
+21,0.9,3,SL,CRO,0.97
+21,0.9,3,SL,TSB,0.97
+21,0.9,3,SL,SBA,0.97
+21,0.9,3,SL,ES,0.97
+21,0.9,3,SL,ARIMA,0.97
+21,0.9,3,SL,ADIDA,0.97
+21,0.9,3,SL,iMAPA,0.97
+21,0.9,3,SL,LGBM,0.97
+21,0.9,3,Fill Rate,Naive,0.98
+21,0.9,3,Fill Rate,sNaive,0.97
+21,0.9,3,Fill Rate,Quant,0.96
+21,0.9,3,Fill Rate,MA,0.97
+21,0.9,3,Fill Rate,SES,0.97
+21,0.9,3,Fill Rate,CRO,0.96
+21,0.9,3,Fill Rate,TSB,0.97
+21,0.9,3,Fill Rate,SBA,0.96
+21,0.9,3,Fill Rate,ES,0.97
+21,0.9,3,Fill Rate,ARIMA,0.97
+21,0.9,3,Fill Rate,ADIDA,0.97
+21,0.9,3,Fill Rate,iMAPA,0.97
+21,0.9,3,Fill Rate,LGBM,0.97
+21,0.9,3,Ctot,Naive,192000.0
+21,0.9,3,Ctot,sNaive,201000.0
+21,0.9,3,Ctot,Quant,246000.0
+21,0.9,3,Ctot,MA,200000.0
+21,0.9,3,Ctot,SES,199000.0
+21,0.9,3,Ctot,CRO,214000.0
+21,0.9,3,Ctot,TSB,205000.0
+21,0.9,3,Ctot,SBA,216000.0
+21,0.9,3,Ctot,ES,198000.0
+21,0.9,3,Ctot,ARIMA,196000.0
+21,0.9,3,Ctot,ADIDA,199000.0
+21,0.9,3,Ctot,iMAPA,199000.0
+21,0.9,3,Ctot,LGBM,208000.0
+21,0.9,9,SPL,Naive,6.57
+21,0.9,9,SPL,sNaive,4.05
+21,0.9,9,SPL,Quant,4.78
+21,0.9,9,SPL,MA,3.75
+21,0.9,9,SPL,SES,3.52
+21,0.9,9,SPL,CRO,3.8
+21,0.9,9,SPL,TSB,3.74
+21,0.9,9,SPL,SBA,3.76
+21,0.9,9,SPL,ES,3.6
+21,0.9,9,SPL,ARIMA,3.53
+21,0.9,9,SPL,ADIDA,3.44
+21,0.9,9,SPL,iMAPA,3.45
+21,0.9,9,SPL,LGBM,3.4
+21,0.9,9,Scaled Holding Inventory,Naive,61.49
+21,0.9,9,Scaled Holding Inventory,sNaive,32.05
+21,0.9,9,Scaled Holding Inventory,Quant,25.83
+21,0.9,9,Scaled Holding Inventory,MA,29.22
+21,0.9,9,Scaled Holding Inventory,SES,27.62
+21,0.9,9,Scaled Holding Inventory,CRO,26.54
+21,0.9,9,Scaled Holding Inventory,TSB,28.96
+21,0.9,9,Scaled Holding Inventory,SBA,26.14
+21,0.9,9,Scaled Holding Inventory,ES,28.38
+21,0.9,9,Scaled Holding Inventory,ARIMA,28.36
+21,0.9,9,Scaled Holding Inventory,ADIDA,26.32
+21,0.9,9,Scaled Holding Inventory,iMAPA,26.63
+21,0.9,9,Scaled Holding Inventory,LGBM,24.94
+21,0.9,9,Scaled Lost Sales,Naive,7.77
+21,0.9,9,Scaled Lost Sales,sNaive,11.35
+21,0.9,9,Scaled Lost Sales,Quant,17.29
+21,0.9,9,Scaled Lost Sales,MA,11.45
+21,0.9,9,Scaled Lost Sales,SES,11.77
+21,0.9,9,Scaled Lost Sales,CRO,13.82
+21,0.9,9,Scaled Lost Sales,TSB,12.21
+21,0.9,9,Scaled Lost Sales,SBA,13.97
+21,0.9,9,Scaled Lost Sales,ES,11.73
+21,0.9,9,Scaled Lost Sales,ARIMA,11.75
+21,0.9,9,Scaled Lost Sales,ADIDA,12.37
+21,0.9,9,Scaled Lost Sales,iMAPA,12.25
+21,0.9,9,Scaled Lost Sales,LGBM,12.93
+21,0.9,9,SL,Naive,0.98
+21,0.9,9,SL,sNaive,0.97
+21,0.9,9,SL,Quant,0.97
+21,0.9,9,SL,MA,0.97
+21,0.9,9,SL,SES,0.97
+21,0.9,9,SL,CRO,0.97
+21,0.9,9,SL,TSB,0.97
+21,0.9,9,SL,SBA,0.97
+21,0.9,9,SL,ES,0.97
+21,0.9,9,SL,ARIMA,0.97
+21,0.9,9,SL,ADIDA,0.97
+21,0.9,9,SL,iMAPA,0.97
+21,0.9,9,SL,LGBM,0.97
+21,0.9,9,Fill Rate,Naive,0.98
+21,0.9,9,Fill Rate,sNaive,0.97
+21,0.9,9,Fill Rate,Quant,0.96
+21,0.9,9,Fill Rate,MA,0.97
+21,0.9,9,Fill Rate,SES,0.97
+21,0.9,9,Fill Rate,CRO,0.96
+21,0.9,9,Fill Rate,TSB,0.97
+21,0.9,9,Fill Rate,SBA,0.96
+21,0.9,9,Fill Rate,ES,0.97
+21,0.9,9,Fill Rate,ARIMA,0.97
+21,0.9,9,Fill Rate,ADIDA,0.97
+21,0.9,9,Fill Rate,iMAPA,0.97
+21,0.9,9,Fill Rate,LGBM,0.97
+21,0.9,9,Ctot,Naive,185000.0
+21,0.9,9,Ctot,sNaive,205000.0
+21,0.9,9,Ctot,Quant,263000.0
+21,0.9,9,Ctot,MA,207000.0
+21,0.9,9,Ctot,SES,208000.0
+21,0.9,9,Ctot,CRO,223000.0
+21,0.9,9,Ctot,TSB,213000.0
+21,0.9,9,Ctot,SBA,224000.0
+21,0.9,9,Ctot,ES,206000.0
+21,0.9,9,Ctot,ARIMA,207000.0
+21,0.9,9,Ctot,ADIDA,209000.0
+21,0.9,9,Ctot,iMAPA,209000.0
+21,0.9,9,Ctot,LGBM,212000.0
+21,0.95,3,SPL,Naive,3.21
+21,0.95,3,SPL,sNaive,2.13
+21,0.95,3,SPL,Quant,2.35
+21,0.95,3,SPL,MA,1.99
+21,0.95,3,SPL,SES,1.88
+21,0.95,3,SPL,CRO,2.07
+21,0.95,3,SPL,TSB,2.0
+21,0.95,3,SPL,SBA,2.05
+21,0.95,3,SPL,ES,1.92
+21,0.95,3,SPL,ARIMA,1.89
+21,0.95,3,SPL,ADIDA,1.86
+21,0.95,3,SPL,iMAPA,1.85
+21,0.95,3,SPL,LGBM,1.91
+21,0.95,3,Scaled Holding Inventory,Naive,52.58
+21,0.95,3,Scaled Holding Inventory,sNaive,30.42
+21,0.95,3,Scaled Holding Inventory,Quant,26.68
+21,0.95,3,Scaled Holding Inventory,MA,28.19
+21,0.95,3,Scaled Holding Inventory,SES,26.9
+21,0.95,3,Scaled Holding Inventory,CRO,26.57
+21,0.95,3,Scaled Holding Inventory,TSB,28.06
+21,0.95,3,Scaled Holding Inventory,SBA,26.22
+21,0.95,3,Scaled Holding Inventory,ES,27.35
+21,0.95,3,Scaled Holding Inventory,ARIMA,27.35
+21,0.95,3,Scaled Holding Inventory,ADIDA,26.02
+21,0.95,3,Scaled Holding Inventory,iMAPA,26.19
+21,0.95,3,Scaled Holding Inventory,LGBM,25.54
+21,0.95,3,Scaled Lost Sales,Naive,5.56
+21,0.95,3,Scaled Lost Sales,sNaive,7.09
+21,0.95,3,Scaled Lost Sales,Quant,9.26
+21,0.95,3,Scaled Lost Sales,MA,6.97
+21,0.95,3,Scaled Lost Sales,SES,7.09
+21,0.95,3,Scaled Lost Sales,CRO,8.39
+21,0.95,3,Scaled Lost Sales,TSB,7.54
+21,0.95,3,Scaled Lost Sales,SBA,8.5
+21,0.95,3,Scaled Lost Sales,ES,7.11
+21,0.95,3,Scaled Lost Sales,ARIMA,7.06
+21,0.95,3,Scaled Lost Sales,ADIDA,7.41
+21,0.95,3,Scaled Lost Sales,iMAPA,7.31
+21,0.95,3,Scaled Lost Sales,LGBM,8.22
+21,0.95,3,SL,Naive,0.99
+21,0.95,3,SL,sNaive,0.98
+21,0.95,3,SL,Quant,0.98
+21,0.95,3,SL,MA,0.98
+21,0.95,3,SL,SES,0.98
+21,0.95,3,SL,CRO,0.98
+21,0.95,3,SL,TSB,0.98
+21,0.95,3,SL,SBA,0.98
+21,0.95,3,SL,ES,0.98
+21,0.95,3,SL,ARIMA,0.98
+21,0.95,3,SL,ADIDA,0.98
+21,0.95,3,SL,iMAPA,0.98
+21,0.95,3,SL,LGBM,0.98
+21,0.95,3,Fill Rate,Naive,0.99
+21,0.95,3,Fill Rate,sNaive,0.98
+21,0.95,3,Fill Rate,Quant,0.98
+21,0.95,3,Fill Rate,MA,0.98
+21,0.95,3,Fill Rate,SES,0.98
+21,0.95,3,Fill Rate,CRO,0.98
+21,0.95,3,Fill Rate,TSB,0.98
+21,0.95,3,Fill Rate,SBA,0.98
+21,0.95,3,Fill Rate,ES,0.98
+21,0.95,3,Fill Rate,ARIMA,0.98
+21,0.95,3,Fill Rate,ADIDA,0.98
+21,0.95,3,Fill Rate,iMAPA,0.98
+21,0.95,3,Fill Rate,LGBM,0.98
+21,0.95,3,Ctot,Naive,150000.0
+21,0.95,3,Ctot,sNaive,158000.0
+21,0.95,3,Ctot,Quant,182000.0
+21,0.95,3,Ctot,MA,158000.0
+21,0.95,3,Ctot,SES,158000.0
+21,0.95,3,Ctot,CRO,169000.0
+21,0.95,3,Ctot,TSB,162000.0
+21,0.95,3,Ctot,SBA,171000.0
+21,0.95,3,Ctot,ES,158000.0
+21,0.95,3,Ctot,ARIMA,159000.0
+21,0.95,3,Ctot,ADIDA,159000.0
+21,0.95,3,Ctot,iMAPA,159000.0
+21,0.95,3,Ctot,LGBM,166000.0
+21,0.95,9,SPL,Naive,3.95
+21,0.95,9,SPL,sNaive,2.63
+21,0.95,9,SPL,Quant,3.01
+21,0.95,9,SPL,MA,2.46
+21,0.95,9,SPL,SES,2.32
+21,0.95,9,SPL,CRO,2.52
+21,0.95,9,SPL,TSB,2.48
+21,0.95,9,SPL,SBA,2.49
+21,0.95,9,SPL,ES,2.39
+21,0.95,9,SPL,ARIMA,2.35
+21,0.95,9,SPL,ADIDA,2.28
+21,0.95,9,SPL,iMAPA,2.28
+21,0.95,9,SPL,LGBM,2.24
+21,0.95,9,Scaled Holding Inventory,Naive,66.25
+21,0.95,9,Scaled Holding Inventory,sNaive,36.27
+21,0.95,9,Scaled Holding Inventory,Quant,30.59
+21,0.95,9,Scaled Holding Inventory,MA,33.27
+21,0.95,9,Scaled Holding Inventory,SES,31.49
+21,0.95,9,Scaled Holding Inventory,CRO,30.56
+21,0.95,9,Scaled Holding Inventory,TSB,33.14
+21,0.95,9,Scaled Holding Inventory,SBA,30.07
+21,0.95,9,Scaled Holding Inventory,ES,32.38
+21,0.95,9,Scaled Holding Inventory,ARIMA,32.38
+21,0.95,9,Scaled Holding Inventory,ADIDA,30.17
+21,0.95,9,Scaled Holding Inventory,iMAPA,30.47
+21,0.95,9,Scaled Holding Inventory,LGBM,28.57
+21,0.95,9,Scaled Lost Sales,Naive,4.84
+21,0.95,9,Scaled Lost Sales,sNaive,7.08
+21,0.95,9,Scaled Lost Sales,Quant,10.33
+21,0.95,9,Scaled Lost Sales,MA,7.19
+21,0.95,9,Scaled Lost Sales,SES,7.49
+21,0.95,9,Scaled Lost Sales,CRO,8.89
+21,0.95,9,Scaled Lost Sales,TSB,7.7
+21,0.95,9,Scaled Lost Sales,SBA,9.02
+21,0.95,9,Scaled Lost Sales,ES,7.51
+21,0.95,9,Scaled Lost Sales,ARIMA,7.51
+21,0.95,9,Scaled Lost Sales,ADIDA,7.89
+21,0.95,9,Scaled Lost Sales,iMAPA,7.79
+21,0.95,9,Scaled Lost Sales,LGBM,8.45
+21,0.95,9,SL,Naive,0.99
+21,0.95,9,SL,sNaive,0.98
+21,0.95,9,SL,Quant,0.98
+21,0.95,9,SL,MA,0.98
+21,0.95,9,SL,SES,0.98
+21,0.95,9,SL,CRO,0.98
+21,0.95,9,SL,TSB,0.98
+21,0.95,9,SL,SBA,0.98
+21,0.95,9,SL,ES,0.98
+21,0.95,9,SL,ARIMA,0.98
+21,0.95,9,SL,ADIDA,0.98
+21,0.95,9,SL,iMAPA,0.98
+21,0.95,9,SL,LGBM,0.98
+21,0.95,9,Fill Rate,Naive,0.99
+21,0.95,9,Fill Rate,sNaive,0.98
+21,0.95,9,Fill Rate,Quant,0.98
+21,0.95,9,Fill Rate,MA,0.98
+21,0.95,9,Fill Rate,SES,0.98
+21,0.95,9,Fill Rate,CRO,0.98
+21,0.95,9,Fill Rate,TSB,0.98
+21,0.95,9,Fill Rate,SBA,0.98
+21,0.95,9,Fill Rate,ES,0.98
+21,0.95,9,Fill Rate,ARIMA,0.98
+21,0.95,9,Fill Rate,ADIDA,0.98
+21,0.95,9,Fill Rate,iMAPA,0.98
+21,0.95,9,Fill Rate,LGBM,0.98
+21,0.95,9,Ctot,Naive,148000.0
+21,0.95,9,Ctot,sNaive,161000.0
+21,0.95,9,Ctot,Quant,198000.0
+21,0.95,9,Ctot,MA,163000.0
+21,0.95,9,Ctot,SES,165000.0
+21,0.95,9,Ctot,CRO,176000.0
+21,0.95,9,Ctot,TSB,168000.0
+21,0.95,9,Ctot,SBA,177000.0
+21,0.95,9,Ctot,ES,164000.0
+21,0.95,9,Ctot,ARIMA,167000.0
+21,0.95,9,Ctot,ADIDA,166000.0
+21,0.95,9,Ctot,iMAPA,166000.0
+21,0.95,9,Ctot,LGBM,171000.0
+21,0.99,3,SPL,Naive,1.1
+21,0.99,3,SPL,sNaive,0.83
+21,0.99,3,SPL,Quant,1.21
+21,0.99,3,SPL,MA,0.79
+21,0.99,3,SPL,SES,0.75
+21,0.99,3,SPL,CRO,0.84
+21,0.99,3,SPL,TSB,0.81
+21,0.99,3,SPL,SBA,0.83
+21,0.99,3,SPL,ES,0.77
+21,0.99,3,SPL,ARIMA,0.77
+21,0.99,3,SPL,ADIDA,0.75
+21,0.99,3,SPL,iMAPA,0.74
+21,0.99,3,SPL,LGBM,0.78
+21,0.99,3,Scaled Holding Inventory,Naive,58.03
+21,0.99,3,Scaled Holding Inventory,sNaive,35.79
+21,0.99,3,Scaled Holding Inventory,Quant,28.29
+21,0.99,3,Scaled Holding Inventory,MA,33.47
+21,0.99,3,Scaled Holding Inventory,SES,32.0
+21,0.99,3,Scaled Holding Inventory,CRO,31.47
+21,0.99,3,Scaled Holding Inventory,TSB,33.5
+21,0.99,3,Scaled Holding Inventory,SBA,31.03
+21,0.99,3,Scaled Holding Inventory,ES,32.53
+21,0.99,3,Scaled Holding Inventory,ARIMA,32.59
+21,0.99,3,Scaled Holding Inventory,ADIDA,31.07
+21,0.99,3,Scaled Holding Inventory,iMAPA,31.26
+21,0.99,3,Scaled Holding Inventory,LGBM,30.14
+21,0.99,3,Scaled Lost Sales,Naive,3.04
+21,0.99,3,Scaled Lost Sales,sNaive,3.78
+21,0.99,3,Scaled Lost Sales,Quant,7.76
+21,0.99,3,Scaled Lost Sales,MA,3.76
+21,0.99,3,Scaled Lost Sales,SES,3.86
+21,0.99,3,Scaled Lost Sales,CRO,4.62
+21,0.99,3,Scaled Lost Sales,TSB,4.12
+21,0.99,3,Scaled Lost Sales,SBA,4.69
+21,0.99,3,Scaled Lost Sales,ES,3.88
+21,0.99,3,Scaled Lost Sales,ARIMA,3.87
+21,0.99,3,Scaled Lost Sales,ADIDA,4.05
+21,0.99,3,Scaled Lost Sales,iMAPA,3.99
+21,0.99,3,Scaled Lost Sales,LGBM,4.63
+21,0.99,3,SL,Naive,0.99
+21,0.99,3,SL,sNaive,0.99
+21,0.99,3,SL,Quant,0.99
+21,0.99,3,SL,MA,0.99
+21,0.99,3,SL,SES,0.99
+21,0.99,3,SL,CRO,0.99
+21,0.99,3,SL,TSB,0.99
+21,0.99,3,SL,SBA,0.99
+21,0.99,3,SL,ES,0.99
+21,0.99,3,SL,ARIMA,0.99
+21,0.99,3,SL,ADIDA,0.99
+21,0.99,3,SL,iMAPA,0.99
+21,0.99,3,SL,LGBM,0.99
+21,0.99,3,Fill Rate,Naive,0.99
+21,0.99,3,Fill Rate,sNaive,0.99
+21,0.99,3,Fill Rate,Quant,0.98
+21,0.99,3,Fill Rate,MA,0.99
+21,0.99,3,Fill Rate,SES,0.99
+21,0.99,3,Fill Rate,CRO,0.99
+21,0.99,3,Fill Rate,TSB,0.99
+21,0.99,3,Fill Rate,SBA,0.99
+21,0.99,3,Fill Rate,ES,0.99
+21,0.99,3,Fill Rate,ARIMA,0.99
+21,0.99,3,Fill Rate,ADIDA,0.99
+21,0.99,3,Fill Rate,iMAPA,0.99
+21,0.99,3,Fill Rate,LGBM,0.99
+21,0.99,3,Ctot,Naive,123000.0
+21,0.99,3,Ctot,sNaive,127000.0
+21,0.99,3,Ctot,Quant,168000.0
+21,0.99,3,Ctot,MA,128000.0
+21,0.99,3,Ctot,SES,129000.0
+21,0.99,3,Ctot,CRO,136000.0
+21,0.99,3,Ctot,TSB,132000.0
+21,0.99,3,Ctot,SBA,137000.0
+21,0.99,3,Ctot,ES,129000.0
+21,0.99,3,Ctot,ARIMA,132000.0
+21,0.99,3,Ctot,ADIDA,130000.0
+21,0.99,3,Ctot,iMAPA,130000.0
+21,0.99,3,Ctot,LGBM,136000.0
+21,0.99,9,SPL,Naive,1.35
+21,0.99,9,SPL,sNaive,1.02
+21,0.99,9,SPL,Quant,1.6
+21,0.99,9,SPL,MA,0.97
+21,0.99,9,SPL,SES,0.93
+21,0.99,9,SPL,CRO,1.02
+21,0.99,9,SPL,TSB,1.0
+21,0.99,9,SPL,SBA,1.01
+21,0.99,9,SPL,ES,0.95
+21,0.99,9,SPL,ARIMA,0.95
+21,0.99,9,SPL,ADIDA,0.92
+21,0.99,9,SPL,iMAPA,0.92
+21,0.99,9,SPL,LGBM,0.9
+21,0.99,9,Scaled Holding Inventory,Naive,72.53
+21,0.99,9,Scaled Holding Inventory,sNaive,42.66
+21,0.99,9,Scaled Holding Inventory,Quant,32.58
+21,0.99,9,Scaled Holding Inventory,MA,39.53
+21,0.99,9,Scaled Holding Inventory,SES,37.55
+21,0.99,9,Scaled Holding Inventory,CRO,36.18
+21,0.99,9,Scaled Holding Inventory,TSB,39.61
+21,0.99,9,Scaled Holding Inventory,SBA,35.58
+21,0.99,9,Scaled Holding Inventory,ES,38.51
+21,0.99,9,Scaled Holding Inventory,ARIMA,38.56
+21,0.99,9,Scaled Holding Inventory,ADIDA,36.08
+21,0.99,9,Scaled Holding Inventory,iMAPA,36.44
+21,0.99,9,Scaled Holding Inventory,LGBM,33.53
+21,0.99,9,Scaled Lost Sales,Naive,2.7
+21,0.99,9,Scaled Lost Sales,sNaive,3.79
+21,0.99,9,Scaled Lost Sales,Quant,8.74
+21,0.99,9,Scaled Lost Sales,MA,3.91
+21,0.99,9,Scaled Lost Sales,SES,4.14
+21,0.99,9,Scaled Lost Sales,CRO,5.01
+21,0.99,9,Scaled Lost Sales,TSB,4.2
+21,0.99,9,Scaled Lost Sales,SBA,5.11
+21,0.99,9,Scaled Lost Sales,ES,4.15
+21,0.99,9,Scaled Lost Sales,ARIMA,4.2
+21,0.99,9,Scaled Lost Sales,ADIDA,4.39
+21,0.99,9,Scaled Lost Sales,iMAPA,4.33
+21,0.99,9,Scaled Lost Sales,LGBM,4.95
+21,0.99,9,SL,Naive,0.99
+21,0.99,9,SL,sNaive,0.99
+21,0.99,9,SL,Quant,0.98
+21,0.99,9,SL,MA,0.99
+21,0.99,9,SL,SES,0.99
+21,0.99,9,SL,CRO,0.99
+21,0.99,9,SL,TSB,0.99
+21,0.99,9,SL,SBA,0.99
+21,0.99,9,SL,ES,0.99
+21,0.99,9,SL,ARIMA,0.99
+21,0.99,9,SL,ADIDA,0.99
+21,0.99,9,SL,iMAPA,0.99
+21,0.99,9,SL,LGBM,0.99
+21,0.99,9,Fill Rate,Naive,0.99
+21,0.99,9,Fill Rate,sNaive,0.99
+21,0.99,9,Fill Rate,Quant,0.98
+21,0.99,9,Fill Rate,MA,0.99
+21,0.99,9,Fill Rate,SES,0.99
+21,0.99,9,Fill Rate,CRO,0.99
+21,0.99,9,Fill Rate,TSB,0.99
+21,0.99,9,Fill Rate,SBA,0.99
+21,0.99,9,Fill Rate,ES,0.99
+21,0.99,9,Fill Rate,ARIMA,0.99
+21,0.99,9,Fill Rate,ADIDA,0.99
+21,0.99,9,Fill Rate,iMAPA,0.99
+21,0.99,9,Fill Rate,LGBM,0.99
+21,0.99,9,Ctot,Naive,125000.0
+21,0.99,9,Ctot,sNaive,131000.0
+21,0.99,9,Ctot,Quant,183000.0
+21,0.99,9,Ctot,MA,133000.0
+21,0.99,9,Ctot,SES,135000.0
+21,0.99,9,Ctot,CRO,143000.0
+21,0.99,9,Ctot,TSB,137000.0
+21,0.99,9,Ctot,SBA,143000.0
+21,0.99,9,Ctot,ES,135000.0
+21,0.99,9,Ctot,ARIMA,139000.0
+21,0.99,9,Ctot,ADIDA,137000.0
+21,0.99,9,Ctot,iMAPA,136000.0
+21,0.99,9,Ctot,LGBM,142000.0

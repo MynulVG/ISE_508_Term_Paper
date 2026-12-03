@@ -1,0 +1,15 @@
+{
+ "notebook": "04",
+ "host": "node0016",
+ "python": "3.12.15",
+ "threads": 16,
+ "test_mode": false,
+ "stage": "train",
+ "every": 1,
+ "trees": 1000,
+ "mode": "onehot",
+ "task": 2,
+ "ntasks": 8,
+ "lightgbm": "4.7.0",
+ "finished": "2026-11-06 12:05:33"
+}
